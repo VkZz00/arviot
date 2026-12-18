@@ -132,6 +132,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-20_2BL_Dormagen_vs_Grosswallstadt.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "2BL",
+    "koti": "Dormagen",
+    "vieras": "Grosswallstadt",
+    "exp_diff": 2.8,
+    "exp_total": 63.14,
+    "arvio_ts": "2026-12-18 10:07:54"
+  },
+  {
     "file": "2026-12-20_2BL_Coburg_2000_vs_Dessauer.json",
     "sport": "handball",
     "pvm": "2026-12-20",
