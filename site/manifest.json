@@ -143,6 +143,17 @@
     "arvio_ts": "2026-12-18 10:05:00"
   },
   {
+    "file": "2026-12-19_Superliga_MMTS_Kwidzyn_vs_Kielce.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Superliga",
+    "koti": "MMTS Kwidzyn",
+    "vieras": "Kielce",
+    "exp_diff": -11.55,
+    "exp_total": 62.91,
+    "arvio_ts": "2026-12-18 10:05:08"
+  },
+  {
     "file": "2026-12-19_Superliga_Legionowo_vs_Wisla_Plock.json",
     "sport": "handball",
     "pvm": "2026-12-19",
