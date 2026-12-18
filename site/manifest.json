@@ -385,6 +385,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_Eliteserien_Kristiansand_vs_Sandefjord_TIF.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Eliteserien",
+    "koti": "Kristiansand",
+    "vieras": "Sandefjord TIF",
+    "exp_diff": 0.65,
+    "exp_total": 62.27,
+    "arvio_ts": "2026-12-18 10:04:12"
+  },
+  {
     "file": "2026-12-19_Eliteserien_Bergsoy_vs_Naerbo.json",
     "sport": "handball",
     "pvm": "2026-12-19",
