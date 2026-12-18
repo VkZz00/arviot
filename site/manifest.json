@@ -385,6 +385,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_Eliteserien_Bergsoy_vs_Naerbo.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Eliteserien",
+    "koti": "Bergsoy",
+    "vieras": "Naerbo",
+    "exp_diff": -3.8,
+    "exp_total": 58.73,
+    "arvio_ts": "2026-12-18 10:04:05"
+  },
+  {
     "file": "2026-12-19_Eliteserien_Arendal_vs_Follo.json",
     "sport": "handball",
     "pvm": "2026-12-19",
