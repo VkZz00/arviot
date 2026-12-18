@@ -88,6 +88,17 @@
     "arvio_ts": "2026-12-18 10:08:26"
   },
   {
+    "file": "2026-12-20_Handbollsligan_Skanela_vs_Helsingborg.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "Handbollsligan",
+    "koti": "Skanela",
+    "vieras": "Helsingborg",
+    "exp_diff": -2.22,
+    "exp_total": 59.04,
+    "arvio_ts": "2026-12-18 10:08:45"
+  },
+  {
     "file": "2026-12-20_Handbollsligan_Malmo_vs_Hallby.json",
     "sport": "handball",
     "pvm": "2026-12-20",
