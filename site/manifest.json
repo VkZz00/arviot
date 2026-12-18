@@ -550,6 +550,17 @@
     "arvio_ts": "2026-12-18 10:05:26"
   },
   {
+    "file": "2026-12-19_Andebol1_Aguas_Santas_vs_Santo_Tirso.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Andebol1",
+    "koti": "Aguas Santas",
+    "vieras": "Santo Tirso",
+    "exp_diff": 5.63,
+    "exp_total": 54.2,
+    "arvio_ts": "2026-12-18 10:05:46"
+  },
+  {
     "file": "2026-12-19_Aktialiiga_SIF_vs_HIFK.json",
     "sport": "handball",
     "pvm": "2026-12-19",
