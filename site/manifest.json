@@ -385,6 +385,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_Eliteserien_Arendal_vs_Follo.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Eliteserien",
+    "koti": "Arendal",
+    "vieras": "Follo",
+    "exp_diff": 2.85,
+    "exp_total": 58.34,
+    "arvio_ts": "2026-12-18 10:04:00"
+  },
+  {
     "file": "2026-12-19_DEN1DIV_Vendsyssel_vs_Stoholm.json",
     "sport": "handball",
     "pvm": "2026-12-19",
