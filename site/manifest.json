@@ -132,6 +132,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-20_2BL_Coburg_2000_vs_Dessauer.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "2BL",
+    "koti": "Coburg 2000",
+    "vieras": "Dessauer",
+    "exp_diff": 0.59,
+    "exp_total": 61.82,
+    "arvio_ts": "2026-12-18 10:07:47"
+  },
+  {
     "file": "2026-12-19_Superliga_Ostrow_Wielkopolski_vs_Kalisz.json",
     "sport": "handball",
     "pvm": "2026-12-19",
