@@ -385,6 +385,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_Eliteserien_Sandnes_vs_Viking_TIF.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Eliteserien",
+    "koti": "Sandnes",
+    "vieras": "Viking TIF",
+    "exp_diff": -0.4,
+    "exp_total": 59.61,
+    "arvio_ts": "2026-12-18 10:04:31"
+  },
+  {
     "file": "2026-12-19_Eliteserien_Kristiansand_vs_Sandefjord_TIF.json",
     "sport": "handball",
     "pvm": "2026-12-19",
