@@ -176,6 +176,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_ROMNationala_Teutonii_Ghimbav_vs_Potaissa_Turda.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "ROMNationala",
+    "koti": "Teutonii Ghimbav",
+    "vieras": "Potaissa Turda",
+    "exp_diff": -7.6,
+    "exp_total": 60.8,
+    "arvio_ts": "2026-12-18 10:06:21"
+  },
+  {
     "file": "2026-12-19_ROMNationala_Buzau_vs_CSM_Constanta.json",
     "sport": "handball",
     "pvm": "2026-12-19",
