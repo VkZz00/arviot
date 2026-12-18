@@ -1089,6 +1089,17 @@
     "arvio_ts": "2026-12-18 10:10:50"
   },
   {
+    "file": "2026-12-18_NBI_Csurgoi_vs_Veszprem.json",
+    "sport": "handball",
+    "pvm": "2026-12-18",
+    "liiga": "NBI",
+    "koti": "Csurgoi",
+    "vieras": "Veszprem",
+    "exp_diff": -10.26,
+    "exp_total": 62.16,
+    "arvio_ts": "2026-12-18 19:28:29"
+  },
+  {
     "file": "2026-12-18_KORHLeague_Doosan_vs_Sangmu.json",
     "sport": "handball",
     "pvm": "2026-12-18",
