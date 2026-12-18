@@ -418,6 +418,17 @@
     "arvio_ts": "2026-12-18 10:10:50"
   },
   {
+    "file": "2026-12-19_NBI_Szigetszentmiklosi_vs_Eger.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "NBI",
+    "koti": "Szigetszentmiklosi",
+    "vieras": "Eger",
+    "exp_diff": 5.4,
+    "exp_total": 57.66,
+    "arvio_ts": "2026-12-18 19:29:39"
+  },
+  {
     "file": "2026-12-19_KORHLeague_Incheon_City_vs_Hanam.json",
     "sport": "handball",
     "pvm": "2026-12-19",
