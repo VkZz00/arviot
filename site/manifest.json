@@ -121,6 +121,17 @@
     "arvio_ts": "2026-12-18 10:08:20"
   },
   {
+    "file": "2026-12-20_Handbollsligan_Alingsas_vs_Amo_HK.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "Handbollsligan",
+    "koti": "Alingsas",
+    "vieras": "Amo HK",
+    "exp_diff": 2.29,
+    "exp_total": 59.78,
+    "arvio_ts": "2026-12-18 10:08:50"
+  },
+  {
     "file": "2026-12-20_HBL_Stuttgart_vs_Erlangen.json",
     "sport": "handball",
     "pvm": "2026-12-20",
