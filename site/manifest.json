@@ -176,6 +176,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_SLO1Liga_Krka_vs_Ribnica.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SLO1Liga",
+    "koti": "Krka",
+    "vieras": "Ribnica",
+    "exp_diff": 1.34,
+    "exp_total": 63.59,
+    "arvio_ts": "2026-12-18 10:06:44"
+  },
+  {
     "file": "2026-12-19_SLO1Liga_Jeruzalem_Ormoz_vs_Ajdovscina.json",
     "sport": "handball",
     "pvm": "2026-12-19",
