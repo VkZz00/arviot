@@ -517,6 +517,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_Andebol1_Carvalhos_vs_Sporting.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Andebol1",
+    "koti": "Carvalhos",
+    "vieras": "Sporting",
+    "exp_diff": -18.19,
+    "exp_total": 66.41,
+    "arvio_ts": "2026-12-18 10:05:39"
+  },
+  {
     "file": "2026-12-19_Andebol1_Benfica_vs_ABC_Braga.json",
     "sport": "handball",
     "pvm": "2026-12-19",
