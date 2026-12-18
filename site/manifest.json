@@ -132,6 +132,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_Superliga_Legionowo_vs_Wisla_Plock.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Superliga",
+    "koti": "Legionowo",
+    "vieras": "Wisla Plock",
+    "exp_diff": -12.5,
+    "exp_total": 56.75,
+    "arvio_ts": "2026-12-18 10:04:54"
+  },
+  {
     "file": "2026-12-19_SLO1Liga_Trimo_Trebnje_vs_Skofljica.json",
     "sport": "handball",
     "pvm": "2026-12-19",
