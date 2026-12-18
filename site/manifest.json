@@ -649,6 +649,17 @@
     "arvio_ts": "2026-12-18 09:51:03"
   },
   {
+    "file": "2026-12-18_ROMNationala_Din._Bucuresti_vs_Suceava.json",
+    "sport": "handball",
+    "pvm": "2026-12-18",
+    "liiga": "ROMNationala",
+    "koti": "Din. Bucuresti",
+    "vieras": "Suceava",
+    "exp_diff": 7.98,
+    "exp_total": 63.54,
+    "arvio_ts": "2026-12-18 10:01:18"
+  },
+  {
     "file": "2026-12-18_Proligue_Val_dOise_vs_Cournon_dAuvergne.json",
     "sport": "handball",
     "pvm": "2026-12-18",
