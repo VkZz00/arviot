@@ -77,6 +77,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-20_Handbollsligan_Skovde_vs_Onnereds.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "Handbollsligan",
+    "koti": "Skovde",
+    "vieras": "Onnereds",
+    "exp_diff": 2.45,
+    "exp_total": 60.91,
+    "arvio_ts": "2026-12-18 10:08:26"
+  },
+  {
     "file": "2026-12-20_Handbollsligan_Karlskrona_vs_Savehof.json",
     "sport": "handball",
     "pvm": "2026-12-20",
