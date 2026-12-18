@@ -396,6 +396,17 @@
     "arvio_ts": "2026-12-18 10:04:12"
   },
   {
+    "file": "2026-12-19_Eliteserien_Elverum_vs_Bergen.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Eliteserien",
+    "koti": "Elverum",
+    "vieras": "Bergen",
+    "exp_diff": 6.48,
+    "exp_total": 60.95,
+    "arvio_ts": "2026-12-18 10:04:24"
+  },
+  {
     "file": "2026-12-19_Eliteserien_Bergsoy_vs_Naerbo.json",
     "sport": "handball",
     "pvm": "2026-12-19",
