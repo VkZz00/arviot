@@ -517,6 +517,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_Andebol1_Vitoria_SC_vs_Povoa.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Andebol1",
+    "koti": "Vitoria SC",
+    "vieras": "Povoa",
+    "exp_diff": -1.68,
+    "exp_total": 58.52,
+    "arvio_ts": "2026-12-18 10:05:55"
+  },
+  {
     "file": "2026-12-19_Andebol1_Carvalhos_vs_Sporting.json",
     "sport": "handball",
     "pvm": "2026-12-19",
