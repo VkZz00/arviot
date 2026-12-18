@@ -176,6 +176,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_ROMNationala_Buzau_vs_CSM_Constanta.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "ROMNationala",
+    "koti": "Buzau",
+    "vieras": "CSM Constanta",
+    "exp_diff": 2.91,
+    "exp_total": 58.34,
+    "arvio_ts": "2026-12-18 10:06:12"
+  },
+  {
     "file": "2026-12-19_QHL_Zurich_vs_Wacker_Thun.json",
     "sport": "handball",
     "pvm": "2026-12-19",
