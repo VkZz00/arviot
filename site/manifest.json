@@ -187,6 +187,17 @@
     "arvio_ts": "2026-12-18 10:06:57"
   },
   {
+    "file": "2026-12-19_SWEAllsvenskan_Kungalvs_HK_vs_Drott.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SWEAllsvenskan",
+    "koti": "Kungalvs HK",
+    "vieras": "Drott",
+    "exp_diff": 1.18,
+    "exp_total": 59.83,
+    "arvio_ts": "2026-12-18 10:07:12"
+  },
+  {
     "file": "2026-12-19_SLO1Liga_Trimo_Trebnje_vs_Skofljica.json",
     "sport": "handball",
     "pvm": "2026-12-19",
