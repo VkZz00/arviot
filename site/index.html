@@ -54,7 +54,7 @@
 <div id="empty">Ei arvioita.</div>
 
 <script>
-const DATA_BASE = 'estimates/';
+const DATA_BASE = '../estimates/';
 let manifest = [];
 let estimates = {};
 
@@ -149,7 +149,7 @@ async function toggleCard(id, file) {
   if (!card.classList.toggle('open')) return;
   if (!estimates[file]) {
     try {
-      estimates[file] = await (await fetch(DATA_BASE + file)).json();
+      estimates[file] = await (await fetch(DATA_BASE + encodeURIComponent(file))).json();
     } catch {
       detail.innerHTML = '<em>Lataus epäonnistui.</em>';
       return;
