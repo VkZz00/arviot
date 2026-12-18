@@ -54,7 +54,7 @@
 <div id="empty">Ei arvioita.</div>
 
 <script>
-const DATA_BASE = 'estimates/';
+const DATA_BASE = '../estimates/';
 let manifest = [];
 let estimates = {};
 
@@ -64,72 +64,58 @@ function normalize(s) {
     .replace(/[^a-z0-9 ]/g,'');
 }
 
-function fmt(v, digits) {
-  if (v == null) return '—';
-  return Number(v).toFixed(digits ?? 2);
-}
-
 function pct(v) { return v == null ? '—' : (Number(v)*100).toFixed(1)+'%'; }
 function fair(v) { return v == null ? '—' : Number(v).toFixed(2); }
 function push(v) { return (!v || Number(v) < 0.001) ? '' : (Number(v)*100).toFixed(1)+'%'; }
-
 function ahLabel(g) { return (Number(g.ah) >= 0 ? '+' : '') + Number(g.ah).toFixed(1); }
 
 function renderDetail(d) {
-  const p = d;
   let html = '';
 
-  // 1X2
   html += '<div class="section-title">1X2</div>';
   html += '<table><thead><tr><th></th><th>1 (koti)</th><th>X</th><th>2 (vieras)</th></tr></thead><tbody>';
-  html += `<tr><td>%</td><td>${pct(p.p_H)}</td><td>${pct(p.p_D)}</td><td>${pct(p.p_A)}</td></tr>`;
-  html += `<tr><td class="fair">Fair</td><td class="fair">${fair(p.fair_H)}</td><td class="fair">${fair(p.fair_D)}</td><td class="fair">${fair(p.fair_A)}</td></tr>`;
+  html += `<tr><td>%</td><td>${pct(d.p_H)}</td><td>${pct(d.p_D)}</td><td>${pct(d.p_A)}</td></tr>`;
+  html += `<tr><td class="fair">Fair</td><td class="fair">${fair(d.fair_H)}</td><td class="fair">${fair(d.fair_D)}</td><td class="fair">${fair(d.fair_A)}</td></tr>`;
   html += '</tbody></table>';
 
-  // ML
   html += '<div class="section-title">ML (Draw No Bet)</div>';
   html += '<table><thead><tr><th></th><th>Koti</th><th>Vieras</th></tr></thead><tbody>';
-  html += `<tr><td>%</td><td>${pct(p.p_ml_H)}</td><td>${pct(p.p_ml_A)}</td></tr>`;
-  html += `<tr><td class="fair">Fair</td><td class="fair">${fair(p.fair_ml_H)}</td><td class="fair">${fair(p.fair_ml_A)}</td></tr>`;
+  html += `<tr><td>%</td><td>${pct(d.p_ml_H)}</td><td>${pct(d.p_ml_A)}</td></tr>`;
+  html += `<tr><td class="fair">Fair</td><td class="fair">${fair(d.fair_ml_H)}</td><td class="fair">${fair(d.fair_ml_A)}</td></tr>`;
   html += '</tbody></table>';
 
-  // AH grid
-  if (p.ah_grid && p.ah_grid.length) {
+  if (d.ah_grid && d.ah_grid.length) {
     html += '<div class="section-title">Tasoitus (AH)</div>';
     html += '<table><thead><tr><th>Linja</th><th>Koti %</th><th>Fair</th><th>Vieras %</th><th>Fair</th><th>Push</th></tr></thead><tbody>';
-    for (const g of p.ah_grid) {
-      const main = g.main ? ' class="main-row"' : '';
-      const pu = push(g.p_push);
-      html += `<tr${main}><td>${ahLabel(g)}${g.main ? ' ★' : ''}</td>`
+    for (const g of d.ah_grid) {
+      const cls = g.main ? ' class="main-row"' : '';
+      html += `<tr${cls}><td>${ahLabel(g)}${g.main ? ' ★' : ''}</td>`
         + `<td>${pct(g.p_H)}</td><td class="fair">${fair(g.fair_H)}</td>`
         + `<td>${pct(g.p_A)}</td><td class="fair">${fair(g.fair_A)}</td>`
-        + `<td class="push-cell">${pu}</td></tr>`;
+        + `<td class="push-cell">${push(g.p_push)}</td></tr>`;
     }
     html += '</tbody></table>';
   }
 
-  // O/U grid
-  if (p.ou_grid && p.ou_grid.length) {
+  if (d.ou_grid && d.ou_grid.length) {
     html += '<div class="section-title">Yli/Alle (O/U)</div>';
     html += '<table><thead><tr><th>Linja</th><th>Yli %</th><th>Fair</th><th>Alle %</th><th>Fair</th><th>Push</th></tr></thead><tbody>';
-    for (const g of p.ou_grid) {
-      const main = g.main ? ' class="main-row"' : '';
-      const pu = push(g.p_push);
-      html += `<tr${main}><td>${Number(g.ou).toFixed(1)}${g.main ? ' ★' : ''}</td>`
+    for (const g of d.ou_grid) {
+      const cls = g.main ? ' class="main-row"' : '';
+      html += `<tr${cls}><td>${Number(g.ou).toFixed(1)}${g.main ? ' ★' : ''}</td>`
         + `<td>${pct(g.p_over)}</td><td class="fair">${fair(g.fair_over)}</td>`
         + `<td>${pct(g.p_under)}</td><td class="fair">${fair(g.fair_under)}</td>`
-        + `<td class="push-cell">${pu}</td></tr>`;
+        + `<td class="push-cell">${push(g.p_push)}</td></tr>`;
     }
     html += '</tbody></table>';
   }
 
-  // Pinnacle
-  if (p.pinnacle && Object.keys(p.pinnacle).length) {
-    const pin = p.pinnacle;
+  if (d.pinnacle && Object.keys(d.pinnacle).length) {
+    const pin = d.pinnacle;
     html += '<div class="section-title">Pinnacle</div><div class="pin-section">';
-    if (pin.pin_ml_H) html += `ML: koti ${pin.pin_ml_H} / vieras ${pin.pin_ml_A} &nbsp;`;
-    if (pin.pin_ah_line != null) html += `AH: ${pin.pin_ah_line} koti ${pin.pin_ah_H} / vieras ${pin.pin_ah_A} &nbsp;`;
-    if (pin.pin_ou_line != null) html += `O/U: ${pin.pin_ou_line} yli ${pin.pin_ou_over} / alle ${pin.pin_ou_under}`;
+    if (pin.pin_ml_H) html += `ML: koti ${pin.pin_ml_H} / vieras ${pin.pin_ml_A}&nbsp; `;
+    if (pin.pin_ah_line != null) html += `AH ${pin.pin_ah_line}: koti ${pin.pin_ah_H} / vieras ${pin.pin_ah_A}&nbsp; `;
+    if (pin.pin_ou_line != null) html += `O/U ${pin.pin_ou_line}: yli ${pin.pin_ou_over} / alle ${pin.pin_ou_under}`;
     if (pin.pin_fetched) html += `<br><span style="color:var(--muted);font-size:11px">Haettu: ${pin.pin_fetched}</span>`;
     html += '</div>';
   }
@@ -137,35 +123,34 @@ function renderDetail(d) {
   return html;
 }
 
-function renderCard(entry) {
-  const id = entry.file.replace(/[^a-z0-9]/gi,'_');
-  const diffSign = entry.exp_diff > 0 ? '+' : '';
-  return `<div class="card" id="card_${id}" onclick="toggleCard('${id}','${entry.file}')">
+function renderCard(e) {
+  const id      = e.file.replace(/[^a-z0-9]/gi,'_');
+  const diffStr = e.exp_diff != null ? (e.exp_diff >= 0 ? '+' : '') + Number(e.exp_diff).toFixed(2) : '—';
+  const totStr  = e.exp_total != null ? Number(e.exp_total).toFixed(1) : '—';
+  return `<div class="card" id="card_${id}" onclick="toggleCard('${id}','${e.file}')">
     <div class="card-header">
-      <span class="badge">${entry.pvm}</span>
-      <span class="badge">${entry.liiga}</span>
-      <span class="badge">${entry.sport || ''}</span>
-      <span class="match-name">${entry.koti} vs ${entry.vieras}</span>
-      <span class="meta">${entry.arvio_ts ? entry.arvio_ts.slice(0,16) : ''}</span>
+      <span class="badge">${e.pvm}</span>
+      <span class="badge">${e.liiga}</span>
+      <span class="badge">${e.sport || ''}</span>
+      <span class="match-name">${e.koti} vs ${e.vieras}</span>
+      <span class="meta">${(e.arvio_ts||'').slice(0,16)}</span>
     </div>
     <div class="stats">
-      <div class="stat"><div class="val">${entry.exp_diff != null ? diffSign+Number(entry.exp_diff).toFixed(2) : '—'}</div><div class="lbl">Maaliero</div></div>
-      <div class="stat"><div class="val">${entry.exp_total != null ? Number(entry.exp_total).toFixed(1) : '—'}</div><div class="lbl">Kokonaismaalit</div></div>
+      <div class="stat"><div class="val">${diffStr}</div><div class="lbl">Maaliero</div></div>
+      <div class="stat"><div class="val">${totStr}</div><div class="lbl">Kokonaismaalit</div></div>
     </div>
     <div class="detail" id="detail_${id}">Ladataan...</div>
   </div>`;
 }
 
 async function toggleCard(id, file) {
-  const card = document.getElementById('card_'+id);
+  const card   = document.getElementById('card_'+id);
   const detail = document.getElementById('detail_'+id);
-  const isOpen = card.classList.toggle('open');
-  if (!isOpen) return;
+  if (!card.classList.toggle('open')) return;
   if (!estimates[file]) {
     try {
-      const r = await fetch(DATA_BASE + file);
-      estimates[file] = await r.json();
-    } catch(e) {
+      estimates[file] = await (await fetch(DATA_BASE + encodeURIComponent(file))).json();
+    } catch {
       detail.innerHTML = '<em>Lataus epäonnistui.</em>';
       return;
     }
@@ -174,31 +159,24 @@ async function toggleCard(id, file) {
 }
 
 function render(entries) {
-  const list = document.getElementById('list');
-  const empty = document.getElementById('empty');
-  list.innerHTML = entries.map(renderCard).join('');
-  empty.style.display = entries.length ? 'none' : 'block';
+  document.getElementById('list').innerHTML = entries.map(renderCard).join('');
+  document.getElementById('empty').style.display = entries.length ? 'none' : 'block';
 }
 
 function filter() {
-  const q = normalize(document.getElementById('search').value);
+  const q  = normalize(document.getElementById('search').value);
   const sp = document.getElementById('sport-filter').value;
-  const filtered = manifest.filter(e => {
+  render(manifest.filter(e => {
     if (sp && e.sport !== sp) return false;
     if (!q) return true;
     const hay = normalize(e.koti + ' ' + e.vieras + ' ' + e.liiga);
     return q.split(' ').every(w => hay.includes(w));
-  });
-  render(filtered);
+  }));
 }
 
 async function init() {
-  try {
-    const r = await fetch('manifest.json?t='+Date.now());
-    manifest = await r.json();
-  } catch(e) {
-    manifest = [];
-  }
+  try { manifest = await (await fetch('manifest.json?t='+Date.now())).json(); }
+  catch { manifest = []; }
   render(manifest);
   document.getElementById('search').addEventListener('input', filter);
   document.getElementById('sport-filter').addEventListener('change', filter);
