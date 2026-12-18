@@ -418,6 +418,17 @@
     "arvio_ts": "2026-12-18 10:04:24"
   },
   {
+    "file": "2026-12-19_Eliteserien_Drammen_vs_Fjellhammer.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Eliteserien",
+    "koti": "Drammen",
+    "vieras": "Fjellhammer",
+    "exp_diff": -1.35,
+    "exp_total": 56.21,
+    "arvio_ts": "2026-12-18 10:04:37"
+  },
+  {
     "file": "2026-12-19_Eliteserien_Bergsoy_vs_Naerbo.json",
     "sport": "handball",
     "pvm": "2026-12-19",
