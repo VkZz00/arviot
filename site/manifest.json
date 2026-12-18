@@ -165,6 +165,17 @@
     "arvio_ts": "2026-12-18 10:04:54"
   },
   {
+    "file": "2026-12-19_SWEAllsvenskan_Torslanda_vs_Guif.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SWEAllsvenskan",
+    "koti": "Torslanda",
+    "vieras": "Guif",
+    "exp_diff": -1.94,
+    "exp_total": 60.16,
+    "arvio_ts": "2026-12-18 10:06:57"
+  },
+  {
     "file": "2026-12-19_SLO1Liga_Trimo_Trebnje_vs_Skofljica.json",
     "sport": "handball",
     "pvm": "2026-12-19",
