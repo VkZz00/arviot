@@ -517,6 +517,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_Andebol1_Benfica_vs_ABC_Braga.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Andebol1",
+    "koti": "Benfica",
+    "vieras": "ABC Braga",
+    "exp_diff": 7.49,
+    "exp_total": 60.34,
+    "arvio_ts": "2026-12-18 10:05:34"
+  },
+  {
     "file": "2026-12-19_Andebol1_Belenenses_vs_Avanca.json",
     "sport": "handball",
     "pvm": "2026-12-19",
