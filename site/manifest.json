@@ -77,6 +77,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-20_Handbollsligan_Karlskrona_vs_Savehof.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "Handbollsligan",
+    "koti": "Karlskrona",
+    "vieras": "Savehof",
+    "exp_diff": -0.99,
+    "exp_total": 60.36,
+    "arvio_ts": "2026-12-18 10:08:20"
+  },
+  {
     "file": "2026-12-20_HBL_Stuttgart_vs_Erlangen.json",
     "sport": "handball",
     "pvm": "2026-12-20",
