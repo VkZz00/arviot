@@ -132,6 +132,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_Superliga_Ostrow_Wielkopolski_vs_Kalisz.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Superliga",
+    "koti": "Ostrow Wielkopolski",
+    "vieras": "Kalisz",
+    "exp_diff": 1.25,
+    "exp_total": 56.57,
+    "arvio_ts": "2026-12-18 10:05:00"
+  },
+  {
     "file": "2026-12-19_Superliga_Legionowo_vs_Wisla_Plock.json",
     "sport": "handball",
     "pvm": "2026-12-19",
