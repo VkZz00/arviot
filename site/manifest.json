@@ -847,6 +847,17 @@
     "arvio_ts": "2026-12-18 09:51:03"
   },
   {
+    "file": "2026-12-18_CROPremijer_RK_Zagreb_vs_Ardiaei.json",
+    "sport": "handball",
+    "pvm": "2026-12-18",
+    "liiga": "CROPremijer",
+    "koti": "RK Zagreb",
+    "vieras": "Ardiaei",
+    "exp_diff": 14.34,
+    "exp_total": 58.15,
+    "arvio_ts": "2026-12-18 09:59:03"
+  },
+  {
     "file": "2026-12-18_ArkusLiga_Dubocica_vs_Vojvodina.json",
     "sport": "handball",
     "pvm": "2026-12-18",
