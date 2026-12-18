@@ -176,6 +176,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_SLO1Liga_Jeruzalem_Ormoz_vs_Ajdovscina.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SLO1Liga",
+    "koti": "Jeruzalem Ormoz",
+    "vieras": "Ajdovscina",
+    "exp_diff": 0.51,
+    "exp_total": 61.09,
+    "arvio_ts": "2026-12-18 10:06:38"
+  },
+  {
     "file": "2026-12-19_ROMNationala_Teutonii_Ghimbav_vs_Potaissa_Turda.json",
     "sport": "handball",
     "pvm": "2026-12-19",
