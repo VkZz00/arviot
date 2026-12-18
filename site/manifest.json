@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "file": "2026-12-19_2BL_Leipzig_vs_Potsdam.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "2BL",
+    "koti": "Leipzig",
+    "vieras": "Potsdam",
+    "exp_diff": 1.93,
+    "exp_total": 59.99,
+    "arvio_ts": "2026-12-18 09:47:37"
+  }
+]
