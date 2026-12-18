@@ -165,6 +165,17 @@
     "arvio_ts": "2026-12-18 10:04:54"
   },
   {
+    "file": "2026-12-19_SWEAllsvenskan_Varberg_vs_Redbergslids.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SWEAllsvenskan",
+    "koti": "Varberg",
+    "vieras": "Redbergslids",
+    "exp_diff": 2.1,
+    "exp_total": 57.01,
+    "arvio_ts": "2026-12-18 10:07:05"
+  },
+  {
     "file": "2026-12-19_SWEAllsvenskan_Torslanda_vs_Guif.json",
     "sport": "handball",
     "pvm": "2026-12-19",
