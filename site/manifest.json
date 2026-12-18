@@ -187,6 +187,17 @@
     "arvio_ts": "2026-12-18 10:06:57"
   },
   {
+    "file": "2026-12-19_SWEAllsvenskan_Lund_vs_Kroppskultur.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SWEAllsvenskan",
+    "koti": "Lund",
+    "vieras": "Kroppskultur",
+    "exp_diff": 0.74,
+    "exp_total": 58.13,
+    "arvio_ts": "2026-12-18 10:07:24"
+  },
+  {
     "file": "2026-12-19_SWEAllsvenskan_Kungalvs_HK_vs_Drott.json",
     "sport": "handball",
     "pvm": "2026-12-19",
