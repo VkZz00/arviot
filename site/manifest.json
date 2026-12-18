@@ -517,6 +517,17 @@
     "arvio_ts": "2026-12-18 10:03:15"
   },
   {
+    "file": "2026-12-19_Andebol1_Belenenses_vs_Avanca.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Andebol1",
+    "koti": "Belenenses",
+    "vieras": "Avanca",
+    "exp_diff": 3.29,
+    "exp_total": 57.37,
+    "arvio_ts": "2026-12-18 10:05:26"
+  },
+  {
     "file": "2026-12-19_Aktialiiga_SIF_vs_HIFK.json",
     "sport": "handball",
     "pvm": "2026-12-19",
