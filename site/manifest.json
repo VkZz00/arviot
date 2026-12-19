@@ -242,6 +242,17 @@
     "arvio_ts": "2026-12-19 10:16:52"
   },
   {
+    "file": "2026-12-19_TURSuperlig_Goztepe_vs_Guneysu.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "TURSuperlig",
+    "koti": "Goztepe",
+    "vieras": "Guneysu",
+    "exp_diff": -0.61,
+    "exp_total": 64.25,
+    "arvio_ts": "2026-12-19 10:31:26"
+  },
+  {
     "file": "2026-12-19_TURSuperlig_Giresunspor_vs_Spor_Toto.json",
     "sport": "handball",
     "pvm": "2026-12-19",
