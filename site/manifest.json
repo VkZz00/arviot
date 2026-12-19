@@ -286,6 +286,17 @@
     "arvio_ts": "2026-12-19 10:16:52"
   },
   {
+    "file": "2026-12-19_SWEWomenAllsv_Kungalvs_W_vs_Redbergslids_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SWEWomenAllsv",
+    "koti": "Kungalvs W",
+    "vieras": "Redbergslids W",
+    "exp_diff": 3.45,
+    "exp_total": 49.87,
+    "arvio_ts": "2026-12-19 10:20:12"
+  },
+  {
     "file": "2026-12-19_SWEWomenAllsv_Drott_Halmstad_W_vs_Kroppskultur_Dam_W.json",
     "sport": "handball",
     "pvm": "2026-12-19",
