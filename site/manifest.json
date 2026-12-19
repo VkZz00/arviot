@@ -440,6 +440,17 @@
     "arvio_ts": "2026-12-18 20:20:03"
   },
   {
+    "file": "2026-12-19_NOR1DIV_Notteroy_vs_Lillestrom.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "NOR1DIV",
+    "koti": "Notteroy",
+    "vieras": "Lillestrom",
+    "exp_diff": 2.11,
+    "exp_total": 61.33,
+    "arvio_ts": "2026-12-19 10:12:50"
+  },
+  {
     "file": "2026-12-19_NOR1DIV_Nordstrand_vs_Bodo.json",
     "sport": "handball",
     "pvm": "2026-12-19",
