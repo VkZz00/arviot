@@ -275,6 +275,17 @@
     "arvio_ts": "2026-12-19 10:33:11"
   },
   {
+    "file": "2026-12-19_TURSuperlig_Besiktas_vs_Mihaliccik.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "TURSuperlig",
+    "koti": "Besiktas",
+    "vieras": "Mihaliccik",
+    "exp_diff": 14.35,
+    "exp_total": 66.81,
+    "arvio_ts": "2026-12-19 10:33:23"
+  },
+  {
     "file": "2026-12-19_Superliga_Ostrow_Wielkopolski_vs_Kalisz.json",
     "sport": "handball",
     "pvm": "2026-12-19",
