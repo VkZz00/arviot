@@ -286,6 +286,17 @@
     "arvio_ts": "2026-12-19 10:16:52"
   },
   {
+    "file": "2026-12-19_SWEWomenAllsv_Drott_Halmstad_W_vs_Kroppskultur_Dam_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SWEWomenAllsv",
+    "koti": "Drott Halmstad W",
+    "vieras": "Kroppskultur Dam W",
+    "exp_diff": 0.18,
+    "exp_total": 56.3,
+    "arvio_ts": "2026-12-19 10:19:53"
+  },
+  {
     "file": "2026-12-19_SWEAllsvenskan_Varberg_vs_Redbergslids.json",
     "sport": "handball",
     "pvm": "2026-12-19",
