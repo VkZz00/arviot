@@ -297,6 +297,17 @@
     "arvio_ts": "2026-12-19 10:19:53"
   },
   {
+    "file": "2026-12-19_SWEWomenAllsv_Alingsas_W_vs_Tyreso_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SWEWomenAllsv",
+    "koti": "Alingsas W",
+    "vieras": "Tyreso W",
+    "exp_diff": 4.72,
+    "exp_total": 52.52,
+    "arvio_ts": "2026-12-19 10:20:02"
+  },
+  {
     "file": "2026-12-19_SWEAllsvenskan_Varberg_vs_Redbergslids.json",
     "sport": "handball",
     "pvm": "2026-12-19",
