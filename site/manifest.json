@@ -1,5 +1,16 @@
 [
   {
+    "file": "k_NOR1DIV_Halden_vs_Tiller.json",
+    "sport": "handball",
+    "pvm": "k",
+    "liiga": "NOR1DIV",
+    "koti": "Halden",
+    "vieras": "Tiller",
+    "exp_diff": 16.35,
+    "exp_total": 59.99,
+    "arvio_ts": "2026-12-19 10:12:41"
+  },
+  {
     "file": "2026-12-23_Starligue_PSG_vs_Nimes.json",
     "sport": "handball",
     "pvm": "2026-12-23",
