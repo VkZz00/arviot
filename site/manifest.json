@@ -715,6 +715,17 @@
     "arvio_ts": "2026-12-18 20:20:03"
   },
   {
+    "file": "2026-12-19_CZEExtraliga_Brno_vs_Jicin.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "CZEExtraliga",
+    "koti": "Brno",
+    "vieras": "Jicin",
+    "exp_diff": 5.08,
+    "exp_total": 58.3,
+    "arvio_ts": "2026-12-19 09:35:38"
+  },
+  {
     "file": "2026-12-19_Andebol1_Vitoria_SC_vs_Povoa.json",
     "sport": "handball",
     "pvm": "2026-12-19",
