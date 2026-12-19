@@ -440,6 +440,17 @@
     "arvio_ts": "2026-12-19 10:16:52"
   },
   {
+    "file": "2026-12-19_NORWomen1Div_Baekkelaget_W_vs_Fyllingen_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "NORWomen1Div",
+    "koti": "Baekkelaget W",
+    "vieras": "Fyllingen W",
+    "exp_diff": 4.91,
+    "exp_total": 56.25,
+    "arvio_ts": "2026-12-19 10:17:21"
+  },
+  {
     "file": "2026-12-19_NOR1DIV_Notteroy_vs_Lillestrom.json",
     "sport": "handball",
     "pvm": "2026-12-19",
