@@ -715,6 +715,17 @@
     "arvio_ts": "2026-12-18 20:20:03"
   },
   {
+    "file": "2026-12-19_CZEExtraliga_Zubri_vs_Plzen.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "CZEExtraliga",
+    "koti": "Zubri",
+    "vieras": "Plzen",
+    "exp_diff": -0.82,
+    "exp_total": 58.56,
+    "arvio_ts": "2026-12-19 09:37:34"
+  },
+  {
     "file": "2026-12-19_CZEExtraliga_Nove_Veseli_vs_Strakonice.json",
     "sport": "handball",
     "pvm": "2026-12-19",
