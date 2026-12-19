@@ -231,6 +231,17 @@
     "arvio_ts": "2026-12-18 20:20:03"
   },
   {
+    "file": "2026-12-19_TURSuperlig_Giresunspor_vs_Spor_Toto.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "TURSuperlig",
+    "koti": "Giresunspor",
+    "vieras": "Spor Toto",
+    "exp_diff": -7.34,
+    "exp_total": 65.73,
+    "arvio_ts": "2026-12-19 09:59:26"
+  },
+  {
     "file": "2026-12-19_Superliga_Ostrow_Wielkopolski_vs_Kalisz.json",
     "sport": "handball",
     "pvm": "2026-12-19",
