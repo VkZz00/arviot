@@ -429,6 +429,17 @@
     "arvio_ts": "2026-12-18 20:20:03"
   },
   {
+    "file": "2026-12-19_NOR1DIV_Nordstrand_vs_Bodo.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "NOR1DIV",
+    "koti": "Nordstrand",
+    "vieras": "Bodo",
+    "exp_diff": 0.95,
+    "exp_total": 55.89,
+    "arvio_ts": "2026-12-19 10:12:31"
+  },
+  {
     "file": "2026-12-19_NBI_Szigetszentmiklosi_vs_Eger.json",
     "sport": "handball",
     "pvm": "2026-12-19",
