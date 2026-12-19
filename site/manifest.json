@@ -440,6 +440,17 @@
     "arvio_ts": "2026-12-19 10:16:52"
   },
   {
+    "file": "2026-12-19_NORWomen1Div_Storhamar_2_W_vs_Asane_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "NORWomen1Div",
+    "koti": "Storhamar 2 W",
+    "vieras": "Asane W",
+    "exp_diff": -1.08,
+    "exp_total": 54.99,
+    "arvio_ts": "2026-12-19 10:18:14"
+  },
+  {
     "file": "2026-12-19_NORWomen1Div_Stavanger_W_vs_Gjovik_W.json",
     "sport": "handball",
     "pvm": "2026-12-19",
