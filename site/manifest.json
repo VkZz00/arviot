@@ -440,6 +440,17 @@
     "arvio_ts": "2026-12-19 10:16:52"
   },
   {
+    "file": "2026-12-19_NORWomen1Div_Haslum_W_vs_Trondheim_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "NORWomen1Div",
+    "koti": "Haslum W",
+    "vieras": "Trondheim W",
+    "exp_diff": 4.44,
+    "exp_total": 56.73,
+    "arvio_ts": "2026-12-19 10:17:30"
+  },
+  {
     "file": "2026-12-19_NORWomen1Div_Baekkelaget_W_vs_Fyllingen_W.json",
     "sport": "handball",
     "pvm": "2026-12-19",
