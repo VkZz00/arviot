@@ -440,6 +440,17 @@
     "arvio_ts": "2026-12-19 10:16:52"
   },
   {
+    "file": "2026-12-19_NORWomen1Div_Levanger_W_vs_Volda_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "NORWomen1Div",
+    "koti": "Levanger W",
+    "vieras": "Volda W",
+    "exp_diff": 2.91,
+    "exp_total": 56.35,
+    "arvio_ts": "2026-12-19 10:17:40"
+  },
+  {
     "file": "2026-12-19_NORWomen1Div_Haslum_W_vs_Trondheim_W.json",
     "sport": "handball",
     "pvm": "2026-12-19",
