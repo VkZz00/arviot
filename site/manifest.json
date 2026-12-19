@@ -715,6 +715,17 @@
     "arvio_ts": "2026-12-18 20:20:03"
   },
   {
+    "file": "2026-12-19_CZEExtraliga_Nove_Veseli_vs_Strakonice.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "CZEExtraliga",
+    "koti": "Nove Veseli",
+    "vieras": "Strakonice",
+    "exp_diff": 6.16,
+    "exp_total": 59.16,
+    "arvio_ts": "2026-12-19 09:36:53"
+  },
+  {
     "file": "2026-12-19_CZEExtraliga_Brno_vs_Jicin.json",
     "sport": "handball",
     "pvm": "2026-12-19",
