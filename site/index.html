@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arvioarkisto</title>
+<style>
+  :root {
+    --bg: #0d1117; --bg2: #161b22; --bg3: #21262d;
+    --border: #30363d; --text: #c9d1d9; --muted: #8b949e;
+    --accent: #58a6ff; --green: #3fb950; --red: #f85149; --push: #d29922;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, sans-serif; font-size: 14px; }
+  header { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 12px 16px; display: flex; align-items: center; gap: 12px; position: sticky; top: 0; z-index: 10; }
+  header h1 { font-size: 16px; font-weight: 600; }
+  #search { flex: 1; background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; color: var(--text); padding: 6px 10px; font-size: 14px; outline: none; }
+  #search:focus { border-color: var(--accent); }
+  #sport-filter { background: var(--bg3); border: 1px solid var(--border); border-radius: 6px; color: var(--text); padding: 6px 10px; font-size: 14px; outline: none; }
+  #list { padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; }
+  .card { background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; cursor: pointer; transition: border-color .15s; }
+  .card:hover { border-color: var(--accent); }
+  .card.open { border-color: var(--accent); }
+  .card-header { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+  .badge { font-size: 11px; background: var(--bg3); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; color: var(--muted); }
+  .match-name { font-weight: 600; font-size: 15px; flex: 1; }
+  .meta { font-size: 12px; color: var(--muted); }
+  .stats { display: flex; gap: 16px; margin-top: 6px; flex-wrap: wrap; }
+  .stat { text-align: center; }
+  .stat .val { font-size: 16px; font-weight: 700; }
+  .stat .lbl { font-size: 11px; color: var(--muted); }
+  .detail { display: none; margin-top: 12px; border-top: 1px solid var(--border); padding-top: 12px; }
+  .card.open .detail { display: block; }
+  .section-title { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin: 10px 0 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--border); }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted); font-weight: 500; }
+  tr.main-row td { font-weight: 700; color: var(--accent); }
+  .pct { color: var(--text); }
+  .fair { color: var(--muted); }
+  .push-cell { color: var(--push); }
+  .pin-section { background: var(--bg3); border-radius: 6px; padding: 10px; margin-top: 8px; }
+  #empty { display: none; padding: 32px 16px; color: var(--muted); text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Arvioarkisto</h1>
+  <input id="search" type="search" placeholder="Hae joukkuetta tai liigaa…">
+  <select id="sport-filter"><option value="">Kaikki lajit</option><option value="handball">Käsipallo</option></select>
+</header>
+<div id="list"></div>
+<div id="empty">Ei arvioita.</div>
+
+<script>
+const DATA_BASE = '../estimates/';
+let manifest = [];
+let estimates = {};
+
+function normalize(s) {
+  return (s || '').toLowerCase()
+    .replace(/[äå]/g,'a').replace(/ö/g,'o').replace(/ü/g,'u')
+    .replace(/[^a-z0-9 ]/g,'');
+}
+
+function pct(v) { return v == null ? '—' : (Number(v)*100).toFixed(1)+'%'; }
+function fair(v) { return v == null ? '—' : Number(v).toFixed(2); }
+function push(v) { return (!v || Number(v) < 0.001) ? '' : (Number(v)*100).toFixed(1)+'%'; }
+function ahLabel(g) { return (Number(g.ah) >= 0 ? '+' : '') + Number(g.ah).toFixed(1); }
+
+function renderDetail(d) {
+  let html = '';
+
+  html += '<div class="section-title">1X2</div>';
+  html += '<table><thead><tr><th></th><th>1 (koti)</th><th>X</th><th>2 (vieras)</th></tr></thead><tbody>';
+  html += `<tr><td>%</td><td>${pct(d.p_H)}</td><td>${pct(d.p_D)}</td><td>${pct(d.p_A)}</td></tr>`;
+  html += `<tr><td class="fair">Fair</td><td class="fair">${fair(d.fair_H)}</td><td class="fair">${fair(d.fair_D)}</td><td class="fair">${fair(d.fair_A)}</td></tr>`;
+  html += '</tbody></table>';
+
+  html += '<div class="section-title">ML (Draw No Bet)</div>';
+  html += '<table><thead><tr><th></th><th>Koti</th><th>Vieras</th></tr></thead><tbody>';
+  html += `<tr><td>%</td><td>${pct(d.p_ml_H)}</td><td>${pct(d.p_ml_A)}</td></tr>`;
+  html += `<tr><td class="fair">Fair</td><td class="fair">${fair(d.fair_ml_H)}</td><td class="fair">${fair(d.fair_ml_A)}</td></tr>`;
+  html += '</tbody></table>';
+
+  if (d.ah_grid && d.ah_grid.length) {
+    html += '<div class="section-title">Tasoitus (AH)</div>';
+    html += '<table><thead><tr><th>Linja</th><th>Koti %</th><th>Fair</th><th>Vieras %</th><th>Fair</th><th>Push</th></tr></thead><tbody>';
+    for (const g of d.ah_grid) {
+      const cls = g.main ? ' class="main-row"' : '';
+      html += `<tr${cls}><td>${ahLabel(g)}${g.main ? ' ★' : ''}</td>`
+        + `<td>${pct(g.p_H)}</td><td class="fair">${fair(g.fair_H)}</td>`
+        + `<td>${pct(g.p_A)}</td><td class="fair">${fair(g.fair_A)}</td>`
+        + `<td class="push-cell">${push(g.p_push)}</td></tr>`;
+    }
+    html += '</tbody></table>';
+  }
+
+  if (d.ou_grid && d.ou_grid.length) {
+    html += '<div class="section-title">Yli/Alle (O/U)</div>';
+    html += '<table><thead><tr><th>Linja</th><th>Yli %</th><th>Fair</th><th>Alle %</th><th>Fair</th><th>Push</th></tr></thead><tbody>';
+    for (const g of d.ou_grid) {
+      const cls = g.main ? ' class="main-row"' : '';
+      html += `<tr${cls}><td>${Number(g.ou).toFixed(1)}${g.main ? ' ★' : ''}</td>`
+        + `<td>${pct(g.p_over)}</td><td class="fair">${fair(g.fair_over)}</td>`
+        + `<td>${pct(g.p_under)}</td><td class="fair">${fair(g.fair_under)}</td>`
+        + `<td class="push-cell">${push(g.p_push)}</td></tr>`;
+    }
+    html += '</tbody></table>';
+  }
+
+  if (d.pinnacle && Object.keys(d.pinnacle).length) {
+    const pin = d.pinnacle;
+    html += '<div class="section-title">Pinnacle</div><div class="pin-section">';
+    if (pin.pin_ml_H) html += `ML: koti ${pin.pin_ml_H} / vieras ${pin.pin_ml_A}&nbsp; `;
+    if (pin.pin_ah_line != null) html += `AH ${pin.pin_ah_line}: koti ${pin.pin_ah_H} / vieras ${pin.pin_ah_A}&nbsp; `;
+    if (pin.pin_ou_line != null) html += `O/U ${pin.pin_ou_line}: yli ${pin.pin_ou_over} / alle ${pin.pin_ou_under}`;
+    if (pin.pin_fetched) html += `<br><span style="color:var(--muted);font-size:11px">Haettu: ${pin.pin_fetched}</span>`;
+    html += '</div>';
+  }
+
+  return html;
+}
+
+function renderCard(e) {
+  const id      = e.file.replace(/[^a-z0-9]/gi,'_');
+  const diffStr = e.exp_diff != null ? (e.exp_diff >= 0 ? '+' : '') + Number(e.exp_diff).toFixed(2) : '—';
+  const totStr  = e.exp_total != null ? Number(e.exp_total).toFixed(1) : '—';
+  return `<div class="card" id="card_${id}" onclick="toggleCard('${id}','${e.file}')">
+    <div class="card-header">
+      <span class="badge">${e.pvm}</span>
+      <span class="badge">${e.liiga}</span>
+      <span class="badge">${e.sport || ''}</span>
+      <span class="match-name">${e.koti} vs ${e.vieras}</span>
+      <span class="meta">${(e.arvio_ts||'').slice(0,16)}</span>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="val">${diffStr}</div><div class="lbl">Maaliero</div></div>
+      <div class="stat"><div class="val">${totStr}</div><div class="lbl">Kokonaismaalit</div></div>
+    </div>
+    <div class="detail" id="detail_${id}">Ladataan...</div>
+  </div>`;
+}
+
+async function toggleCard(id, file) {
+  const card   = document.getElementById('card_'+id);
+  const detail = document.getElementById('detail_'+id);
+  if (!card.classList.toggle('open')) return;
+  if (!estimates[file]) {
+    try {
+      estimates[file] = await (await fetch(DATA_BASE + encodeURIComponent(file))).json();
+    } catch {
+      detail.innerHTML = '<em>Lataus epäonnistui.</em>';
+      return;
+    }
+  }
+  detail.innerHTML = renderDetail(estimates[file]);
+}
+
+function render(entries) {
+  document.getElementById('list').innerHTML = entries.map(renderCard).join('');
+  document.getElementById('empty').style.display = entries.length ? 'none' : 'block';
+}
+
+function filter() {
+  const q  = normalize(document.getElementById('search').value);
+  const sp = document.getElementById('sport-filter').value;
+  render(manifest.filter(e => {
+    if (sp && e.sport !== sp) return false;
+    if (!q) return true;
+    const hay = normalize(e.koti + ' ' + e.vieras + ' ' + e.liiga);
+    return q.split(' ').every(w => hay.includes(w));
+  }));
+}
+
+async function init() {
+  try { manifest = await (await fetch('manifest.json?t='+Date.now())).json(); }
+  catch { manifest = []; }
+  render(manifest);
+  document.getElementById('search').addEventListener('input', filter);
+  document.getElementById('sport-filter').addEventListener('change', filter);
+}
+
+init();
+</script>
+</body>
+</html>
