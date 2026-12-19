@@ -1207,7 +1207,7 @@
     "vieras": "Nantes",
     "exp_diff": -5.67,
     "exp_total": 62.45,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:32"
   },
   {
     "file": "2026-12-18_Starligue_PSG_vs_Cesson_Rennes-Metropole.json",
@@ -1218,7 +1218,7 @@
     "vieras": "Cesson Rennes-Metropole",
     "exp_diff": 9.1,
     "exp_total": 62.23,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:32"
   },
   {
     "file": "2026-12-18_SWEAllsvenskan_IFK_Ystads_vs_Vasteras_Irsta_HF.json",
@@ -1273,7 +1273,7 @@
     "vieras": "Cournon d'Auvergne",
     "exp_diff": -1.66,
     "exp_total": 63.77,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:31"
   },
   {
     "file": "2026-12-18_Proligue_Massy_Essonne_vs_Besancon.json",
@@ -1284,7 +1284,7 @@
     "vieras": "Besancon",
     "exp_diff": -1.56,
     "exp_total": 63.54,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:32"
   },
   {
     "file": "2026-12-18_Proligue_Ivry_vs_Cherbourg.json",
@@ -1295,7 +1295,7 @@
     "vieras": "Cherbourg",
     "exp_diff": 1.81,
     "exp_total": 61.26,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:31"
   },
   {
     "file": "2026-12-18_Proligue_Frontignan_vs_Istres.json",
@@ -1306,7 +1306,7 @@
     "vieras": "Istres",
     "exp_diff": -4.07,
     "exp_total": 61.66,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:31"
   },
   {
     "file": "2026-12-18_Proligue_Draguignan_Var_vs_Pontault.json",
@@ -1317,7 +1317,7 @@
     "vieras": "Pontault",
     "exp_diff": -5.99,
     "exp_total": 60.57,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:32"
   },
   {
     "file": "2026-12-18_Proligue_Dijon_vs_Valence.json",
@@ -1328,7 +1328,7 @@
     "vieras": "Valence",
     "exp_diff": 5.84,
     "exp_total": 60.24,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:31"
   },
   {
     "file": "2026-12-18_Proligue_Creteil_vs_Saintes.json",
@@ -1339,7 +1339,7 @@
     "vieras": "Saintes",
     "exp_diff": 3.53,
     "exp_total": 63.2,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:31"
   },
   {
     "file": "2026-12-18_NBI_Csurgoi_vs_Veszprem.json",
@@ -1438,7 +1438,7 @@
     "vieras": "HSG Graz",
     "exp_diff": 4.54,
     "exp_total": 66.81,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:32"
   },
   {
     "file": "2026-12-18_DEN1DIV_Raekker_Molle_vs_Midtjylland.json",
@@ -1449,7 +1449,7 @@
     "vieras": "Midtjylland",
     "exp_diff": -0.16,
     "exp_total": 59.55,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:32"
   },
   {
     "file": "2026-12-18_DEN1DIV_Lemvig_vs_Aarhus_Handbold.json",
@@ -1504,7 +1504,7 @@
     "vieras": "Torrelavega",
     "exp_diff": -0.75,
     "exp_total": 62.53,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:31"
   },
   {
     "file": "2026-12-17_Handbollsligan_Helsingborg_vs_Malmo.json",
@@ -1515,7 +1515,7 @@
     "vieras": "Malmo",
     "exp_diff": -0.71,
     "exp_total": 61.73,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:31"
   },
   {
     "file": "2026-12-17_HBL_Flensburg-H_vs_Goppingen.json",
@@ -1526,6 +1526,6 @@
     "vieras": "Goppingen",
     "exp_diff": 5.66,
     "exp_total": 64.22,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-19 11:20:31"
   }
 ]
