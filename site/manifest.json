@@ -462,6 +462,17 @@
     "arvio_ts": "2026-12-19 10:12:31"
   },
   {
+    "file": "2026-12-19_NOR1DIV_Kragero_IF_vs_Asane.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "NOR1DIV",
+    "koti": "Kragero IF",
+    "vieras": "Asane",
+    "exp_diff": -2.25,
+    "exp_total": 60.27,
+    "arvio_ts": "2026-12-19 10:12:59"
+  },
+  {
     "file": "2026-12-19_NBI_Szigetszentmiklosi_vs_Eger.json",
     "sport": "handball",
     "pvm": "2026-12-19",
