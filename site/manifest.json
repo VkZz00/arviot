@@ -1212,13 +1212,13 @@
   {
     "file": "2026-12-19_NOR1DIV_Halden_vs_Tiller.json",
     "sport": "handball",
-    "pvm": "k",
+    "pvm": "2026-12-19",
     "liiga": "NOR1DIV",
     "koti": "Halden",
     "vieras": "Tiller",
     "exp_diff": 16.68,
     "exp_total": 60.48,
-    "arvio_ts": "2026-12-21 17:03:50"
+    "arvio_ts": "2026-12-21 17:13:09"
   },
   {
     "file": "2026-12-19_NOR1DIV_Baekkelaget_vs_Varhaug.json",
