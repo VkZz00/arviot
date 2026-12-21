@@ -1,14 +1,36 @@
 [
   {
-    "file": "k_NOR1DIV_Halden_vs_Tiller.json",
+    "file": "2026-12-25_KORHLeague_Sangmu_vs_Chungnam_Athletic.json",
     "sport": "handball",
-    "pvm": "k",
-    "liiga": "NOR1DIV",
-    "koti": "Halden",
-    "vieras": "Tiller",
-    "exp_diff": 16.35,
-    "exp_total": 59.99,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "pvm": "2026-12-25",
+    "liiga": "KORHLeague",
+    "koti": "Sangmu",
+    "vieras": "Chungnam Athletic",
+    "exp_diff": -1.51,
+    "exp_total": 50.22,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-25_KORHLeague_Incheon_City_vs_Doosan.json",
+    "sport": "handball",
+    "pvm": "2026-12-25",
+    "liiga": "KORHLeague",
+    "koti": "Incheon City",
+    "vieras": "Doosan",
+    "exp_diff": 1.38,
+    "exp_total": 52.9,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-25_KORHLeague_Hanam_vs_SK_Hawks.json",
+    "sport": "handball",
+    "pvm": "2026-12-25",
+    "liiga": "KORHLeague",
+    "koti": "Hanam",
+    "vieras": "SK Hawks",
+    "exp_diff": -2.77,
+    "exp_total": 50.13,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-23_Starligue_PSG_vs_Nimes.json",
@@ -19,7 +41,7 @@
     "vieras": "Nimes",
     "exp_diff": 7.6,
     "exp_total": 62.3,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-23_Starligue_Chartres_vs_Selestat.json",
@@ -30,7 +52,139 @@
     "vieras": "Selestat",
     "exp_diff": -0.7,
     "exp_total": 60.7,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_HBL_Stuttgart_vs_HBW_Balingen-Weilstetten.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "HBL",
+    "koti": "Stuttgart",
+    "vieras": "HBW Balingen-Weilstetten",
+    "exp_diff": 1.99,
+    "exp_total": 56.26,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_HBL_MT_Melsungen_vs_Rhein-Neckar.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "HBL",
+    "koti": "MT Melsungen",
+    "vieras": "Rhein-Neckar",
+    "exp_diff": 2.34,
+    "exp_total": 59.43,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_HBL_Lemgo_vs_Bietigheim-Metterzimmern.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "HBL",
+    "koti": "Lemgo",
+    "vieras": "Bietigheim-Metterzimmern",
+    "exp_diff": 4.89,
+    "exp_total": 61.34,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_HBL_Flensburg-H_vs_Bergischer.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "HBL",
+    "koti": "Flensburg-H.",
+    "vieras": "Bergischer",
+    "exp_diff": 6.86,
+    "exp_total": 65.23,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_Andebol1_Povoa_vs_Aguas_Santas.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "Andebol1",
+    "koti": "Povoa",
+    "vieras": "Aguas Santas",
+    "exp_diff": 1.41,
+    "exp_total": 56.69,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_Andebol1_Avanca_vs_Carvalhos.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "Andebol1",
+    "koti": "Avanca",
+    "vieras": "Carvalhos",
+    "exp_diff": 2.88,
+    "exp_total": 57.45,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_2BL_Nordhorn-Lingen_vs_Leipzig.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "2BL",
+    "koti": "Nordhorn-Lingen",
+    "vieras": "Leipzig",
+    "exp_diff": -1.62,
+    "exp_total": 61.17,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_2BL_Minden_vs_Dormagen.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "2BL",
+    "koti": "Minden",
+    "vieras": "Dormagen",
+    "exp_diff": 3.66,
+    "exp_total": 61.75,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_2BL_Lubeck-Schwartau_vs_Elbflorenz.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "2BL",
+    "koti": "Lubeck-Schwartau",
+    "vieras": "Elbflorenz",
+    "exp_diff": -1.42,
+    "exp_total": 62.32,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_2BL_Grosswallstadt_vs_N-Lubbecke.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "2BL",
+    "koti": "Grosswallstadt",
+    "vieras": "N-Lubbecke",
+    "exp_diff": -0.37,
+    "exp_total": 57.59,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_2BL_Emsdetten_vs_Coburg_2000.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "2BL",
+    "koti": "Emsdetten",
+    "vieras": "Coburg 2000",
+    "exp_diff": 1.51,
+    "exp_total": 59.63,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-23_2BL_Dessauer_vs_Huttenberg.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "2BL",
+    "koti": "Dessauer",
+    "vieras": "Huttenberg",
+    "exp_diff": -0.2,
+    "exp_total": 62.89,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-22_Starligue_Tremblay_vs_Provence_Aix.json",
@@ -41,7 +195,7 @@
     "vieras": "Provence Aix",
     "exp_diff": -0.15,
     "exp_total": 63.92,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-22_Starligue_Toulouse_vs_Chambery_Savoie.json",
@@ -52,7 +206,7 @@
     "vieras": "Chambery Savoie",
     "exp_diff": 1.19,
     "exp_total": 62.11,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-22_Starligue_St_Raphael_vs_Montpellier.json",
@@ -63,7 +217,7 @@
     "vieras": "Montpellier",
     "exp_diff": -3.29,
     "exp_total": 63.4,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-22_Starligue_Nantes_vs_Limoges.json",
@@ -74,7 +228,7 @@
     "vieras": "Limoges",
     "exp_diff": 5.12,
     "exp_total": 64.76,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-22_Starligue_Dunkerque_vs_Saran.json",
@@ -85,7 +239,370 @@
     "vieras": "Saran",
     "exp_diff": -2.19,
     "exp_total": 58.56,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_SWEAllsvenskan_Redbergslids_vs_Torslanda.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "SWEAllsvenskan",
+    "koti": "Redbergslids",
+    "vieras": "Torslanda",
+    "exp_diff": -0.02,
+    "exp_total": 59.16,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Proligue_Saintes_vs_Draguignan_Var.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Proligue",
+    "koti": "Saintes",
+    "vieras": "Draguignan Var",
+    "exp_diff": 1.39,
+    "exp_total": 60.51,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Proligue_Pontault_vs_Massy_Essonne.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Proligue",
+    "koti": "Pontault",
+    "vieras": "Massy Essonne",
+    "exp_diff": 5.88,
+    "exp_total": 62.95,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Proligue_Pau_Billere_vs_Frontignan.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Proligue",
+    "koti": "Pau Billere",
+    "vieras": "Frontignan",
+    "exp_diff": 5.1,
+    "exp_total": 63.25,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Proligue_Istres_vs_Dijon.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Proligue",
+    "koti": "Istres",
+    "vieras": "Dijon",
+    "exp_diff": -1.98,
+    "exp_total": 57.26,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Proligue_Cournon_dAuvergne_vs_Ivry.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Proligue",
+    "koti": "Cournon d'Auvergne",
+    "vieras": "Ivry",
+    "exp_diff": -2.22,
+    "exp_total": 62.54,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Proligue_Besancon_vs_Sarrebourg.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Proligue",
+    "koti": "Besancon",
+    "vieras": "Sarrebourg",
+    "exp_diff": 2.68,
+    "exp_total": 60.1,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Herreligaen_Sonderjyske_vs_Fredericia.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Herreligaen",
+    "koti": "Sonderjyske",
+    "vieras": "Fredericia",
+    "exp_diff": -0.94,
+    "exp_total": 59.73,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Herreligaen_Skanderborg_AGF_vs_Bjerringbro-Silkeborg.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Herreligaen",
+    "koti": "Skanderborg AGF",
+    "vieras": "Bjerringbro/Silkeborg",
+    "exp_diff": 1.34,
+    "exp_total": 62.04,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Herreligaen_Ringsted_vs_Holstebro.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Herreligaen",
+    "koti": "Ringsted",
+    "vieras": "Holstebro",
+    "exp_diff": -2.04,
+    "exp_total": 62.96,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Herreligaen_Ribe-Esbjerg_vs_Skjern.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Herreligaen",
+    "koti": "Ribe-Esbjerg",
+    "vieras": "Skjern",
+    "exp_diff": -1.11,
+    "exp_total": 61.28,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Herreligaen_GOG_vs_Nordsjaelland.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Herreligaen",
+    "koti": "GOG",
+    "vieras": "Nordsjaelland",
+    "exp_diff": 4.63,
+    "exp_total": 62.67,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_Herreligaen_Aalborg_vs_Skive.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "Herreligaen",
+    "koti": "Aalborg",
+    "vieras": "Skive",
+    "exp_diff": 9.01,
+    "exp_total": 64.59,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_HBL_Kiel_vs_Goppingen.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "HBL",
+    "koti": "Kiel",
+    "vieras": "Goppingen",
+    "exp_diff": 5.07,
+    "exp_total": 57.08,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_HBL_Hamburg_vs_Hannover-Burgdorf.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "HBL",
+    "koti": "Hamburg",
+    "vieras": "Hannover-Burgdorf",
+    "exp_diff": -0.06,
+    "exp_total": 60.98,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_HBL_Gummersbach_vs_Fuchse_Berlin.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "HBL",
+    "koti": "Gummersbach",
+    "vieras": "Fuchse Berlin",
+    "exp_diff": -0.84,
+    "exp_total": 64.54,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_HBL_Erlangen_vs_SC_Magdeburg.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "HBL",
+    "koti": "Erlangen",
+    "vieras": "SC Magdeburg",
+    "exp_diff": -6.22,
+    "exp_total": 59.91,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_HBL_Eisenach_vs_HSG_Wetzlar.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "HBL",
+    "koti": "Eisenach",
+    "vieras": "HSG Wetzlar",
+    "exp_diff": 1.24,
+    "exp_total": 60.85,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_ASOBAL_Villa_de_Aranda_vs_Granollers.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "ASOBAL",
+    "koti": "Villa de Aranda",
+    "vieras": "Granollers",
+    "exp_diff": -0.64,
+    "exp_total": 62.38,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_ASOBAL_Torrelavega_vs_Barcelona.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "ASOBAL",
+    "koti": "Torrelavega",
+    "vieras": "Barcelona",
+    "exp_diff": -8.62,
+    "exp_total": 65.35,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_ASOBAL_Horneo_Alicante_vs_La_Rioja.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "ASOBAL",
+    "koti": "Horneo Alicante",
+    "vieras": "La Rioja",
+    "exp_diff": -1.74,
+    "exp_total": 62.58,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_2BL_Potsdam_vs_Hamm-Westfalen.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "2BL",
+    "koti": "Potsdam",
+    "vieras": "Hamm-Westfalen",
+    "exp_diff": 5.48,
+    "exp_total": 59.81,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_2BL_Hagen_vs_Ludwigshafen.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "2BL",
+    "koti": "Hagen",
+    "vieras": "Ludwigshafen",
+    "exp_diff": 5.48,
+    "exp_total": 58.73,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22_2BL_Ferndorf_vs_Essen.json",
+    "sport": "handball",
+    "pvm": "2026-12-22",
+    "liiga": "2BL",
+    "koti": "Ferndorf",
+    "vieras": "Essen",
+    "exp_diff": 0.6,
+    "exp_total": 58.61,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-22'_Herreligaen_Kolding_vs_Mors.json",
+    "sport": "handball",
+    "pvm": "2026-12-22'",
+    "liiga": "Herreligaen",
+    "koti": "Kolding",
+    "vieras": "Mors",
+    "exp_diff": -0.58,
+    "exp_total": 63.16,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-21_SVKExtraliga_Modra_vs_HK_Kosice.json",
+    "sport": "handball",
+    "pvm": "2026-12-21",
+    "liiga": "SVKExtraliga",
+    "koti": "Modra",
+    "vieras": "HK Kosice",
+    "exp_diff": -1.4,
+    "exp_total": 62.32,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-21_Handbollsligan_Ystads_IF_vs_Kristianstad.json",
+    "sport": "handball",
+    "pvm": "2026-12-21",
+    "liiga": "Handbollsligan",
+    "koti": "Ystads IF",
+    "vieras": "Kristianstad",
+    "exp_diff": 0.21,
+    "exp_total": 60.03,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-21_Andebol1_Sporting_vs_Maritimo.json",
+    "sport": "handball",
+    "pvm": "2026-12-21",
+    "liiga": "Andebol1",
+    "koti": "Sporting",
+    "vieras": "Maritimo",
+    "exp_diff": 11.17,
+    "exp_total": 65.59,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-20_Superliga_Slask_Wroclaw_vs_Wybrzeze_Gdansk.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "Superliga",
+    "koti": "Slask Wroclaw",
+    "vieras": "Wybrzeze Gdansk",
+    "exp_diff": -5.16,
+    "exp_total": 62.18,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-20_SWEWomenAllsv_Lugi_W_vs_Karra_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "SWEWomenAllsv",
+    "koti": "Lugi W",
+    "vieras": "Karra W",
+    "exp_diff": 4.72,
+    "exp_total": 54.98,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-20_SWEWomenAllsv_Karlskrona_W_vs_AIK_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "SWEWomenAllsv",
+    "koti": "Karlskrona W",
+    "vieras": "AIK W",
+    "exp_diff": 0.84,
+    "exp_total": 54.95,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-20_SWEAllsvenskan_Aranas_vs_Tumba.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "SWEAllsvenskan",
+    "koti": "Aranas",
+    "vieras": "Tumba",
+    "exp_diff": 1.07,
+    "exp_total": 64.49,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-20_KORHLeague_Incheon_City_vs_Sangmu.json",
+    "sport": "handball",
+    "pvm": "2026-12-20",
+    "liiga": "KORHLeague",
+    "koti": "Incheon City",
+    "vieras": "Sangmu",
+    "exp_diff": 4.89,
+    "exp_total": 52.85,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-20_Handbollsligan_Skovde_vs_Onnereds.json",
@@ -94,9 +611,9 @@
     "liiga": "Handbollsligan",
     "koti": "Skovde",
     "vieras": "Onnereds",
-    "exp_diff": 2.45,
-    "exp_total": 60.91,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 2.64,
+    "exp_total": 61.2,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-20_Handbollsligan_Skanela_vs_Helsingborg.json",
@@ -105,9 +622,9 @@
     "liiga": "Handbollsligan",
     "koti": "Skanela",
     "vieras": "Helsingborg",
-    "exp_diff": -2.22,
-    "exp_total": 59.04,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": -1.86,
+    "exp_total": 58.75,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-20_Handbollsligan_Malmo_vs_Hallby.json",
@@ -116,9 +633,9 @@
     "liiga": "Handbollsligan",
     "koti": "Malmo",
     "vieras": "Hallby",
-    "exp_diff": 4.45,
-    "exp_total": 61.69,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 4.26,
+    "exp_total": 61.52,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-20_Handbollsligan_Lugi_vs_Hammarby.json",
@@ -127,9 +644,9 @@
     "liiga": "Handbollsligan",
     "koti": "Lugi",
     "vieras": "Hammarby",
-    "exp_diff": -3.15,
-    "exp_total": 62.24,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": -2.81,
+    "exp_total": 62.29,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-20_Handbollsligan_Karlskrona_vs_Savehof.json",
@@ -138,9 +655,9 @@
     "liiga": "Handbollsligan",
     "koti": "Karlskrona",
     "vieras": "Savehof",
-    "exp_diff": -0.99,
-    "exp_total": 60.36,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": -1.05,
+    "exp_total": 60.21,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-20_Handbollsligan_Alingsas_vs_Amo_HK.json",
@@ -149,9 +666,9 @@
     "liiga": "Handbollsligan",
     "koti": "Alingsas",
     "vieras": "Amo HK",
-    "exp_diff": 2.29,
-    "exp_total": 59.78,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 2.69,
+    "exp_total": 59.93,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-20_HBL_Stuttgart_vs_Erlangen.json",
@@ -160,9 +677,9 @@
     "liiga": "HBL",
     "koti": "Stuttgart",
     "vieras": "Erlangen",
-    "exp_diff": 2.23,
-    "exp_total": 59.26,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 2.28,
+    "exp_total": 59.23,
+    "arvio_ts": "2026-12-20 09:32:23"
   },
   {
     "file": "2026-12-20_HBL_Lemgo_vs_Eisenach.json",
@@ -171,9 +688,9 @@
     "liiga": "HBL",
     "koti": "Lemgo",
     "vieras": "Eisenach",
-    "exp_diff": 3.35,
-    "exp_total": 60.51,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 3.38,
+    "exp_total": 60.47,
+    "arvio_ts": "2026-12-20 09:32:23"
   },
   {
     "file": "2026-12-20_HBL_Hannover-Burgdorf_vs_SC_Magdeburg.json",
@@ -182,9 +699,9 @@
     "liiga": "HBL",
     "koti": "Hannover-Burgdorf",
     "vieras": "SC Magdeburg",
-    "exp_diff": -5.16,
-    "exp_total": 60.3,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": -5.14,
+    "exp_total": 60.27,
+    "arvio_ts": "2026-12-20 09:32:23"
   },
   {
     "file": "2026-12-20_HBL_HSG_Wetzlar_vs_Bergischer.json",
@@ -193,9 +710,9 @@
     "liiga": "HBL",
     "koti": "HSG Wetzlar",
     "vieras": "Bergischer",
-    "exp_diff": 1.59,
-    "exp_total": 59.2,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 1.62,
+    "exp_total": 59.16,
+    "arvio_ts": "2026-12-20 09:32:24"
   },
   {
     "file": "2026-12-20_HBL_Bietigheim-Metterzimmern_vs_Flensburg-H.json",
@@ -204,9 +721,9 @@
     "liiga": "HBL",
     "koti": "Bietigheim-Metterzimmern",
     "vieras": "Flensburg-H.",
-    "exp_diff": -5.16,
-    "exp_total": 65.32,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": -5.14,
+    "exp_total": 65.28,
+    "arvio_ts": "2026-12-20 09:32:23"
   },
   {
     "file": "2026-12-20_2BL_Elbflorenz_vs_Minden.json",
@@ -215,9 +732,9 @@
     "liiga": "2BL",
     "koti": "Elbflorenz",
     "vieras": "Minden",
-    "exp_diff": 1.75,
-    "exp_total": 62.1,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 1.88,
+    "exp_total": 61.71,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-20_2BL_Dormagen_vs_Grosswallstadt.json",
@@ -226,9 +743,9 @@
     "liiga": "2BL",
     "koti": "Dormagen",
     "vieras": "Grosswallstadt",
-    "exp_diff": 2.8,
-    "exp_total": 63.14,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 2.68,
+    "exp_total": 62.93,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-20_2BL_Coburg_2000_vs_Dessauer.json",
@@ -237,9 +754,9 @@
     "liiga": "2BL",
     "koti": "Coburg 2000",
     "vieras": "Dessauer",
-    "exp_diff": 0.59,
-    "exp_total": 61.82,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 1.0,
+    "exp_total": 61.34,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_TURSuperlig_Istanbul_Genclik_Spor_Kulubu_vs_Bursa_Nilufer_Belediyespor.json",
@@ -248,9 +765,9 @@
     "liiga": "TURSuperlig",
     "koti": "Istanbul Genclik Spor Kulubu",
     "vieras": "Bursa Nilufer Belediyespor",
-    "exp_diff": -0.53,
-    "exp_total": 65.07,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 0.14,
+    "exp_total": 64.92,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_TURSuperlig_Goztepe_vs_Guneysu.json",
@@ -259,9 +776,9 @@
     "liiga": "TURSuperlig",
     "koti": "Goztepe",
     "vieras": "Guneysu",
-    "exp_diff": -0.61,
-    "exp_total": 64.25,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": -1.07,
+    "exp_total": 63.98,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_TURSuperlig_Giresunspor_vs_Spor_Toto.json",
@@ -270,9 +787,9 @@
     "liiga": "TURSuperlig",
     "koti": "Giresunspor",
     "vieras": "Spor Toto",
-    "exp_diff": -7.34,
-    "exp_total": 65.73,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -8.4,
+    "exp_total": 65.21,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_TURSuperlig_Beykoz_Bld_vs_Trabzon.json",
@@ -281,9 +798,9 @@
     "liiga": "TURSuperlig",
     "koti": "Beykoz Bld.",
     "vieras": "Trabzon",
-    "exp_diff": -0.42,
-    "exp_total": 68.11,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 0.4,
+    "exp_total": 68.0,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_TURSuperlig_Besiktas_vs_Mihaliccik.json",
@@ -292,9 +809,9 @@
     "liiga": "TURSuperlig",
     "koti": "Besiktas",
     "vieras": "Mihaliccik",
-    "exp_diff": 14.35,
-    "exp_total": 66.81,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 13.54,
+    "exp_total": 67.09,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Superliga_Ostrow_Wielkopolski_vs_Kalisz.json",
@@ -303,9 +820,9 @@
     "liiga": "Superliga",
     "koti": "Ostrow Wielkopolski",
     "vieras": "Kalisz",
-    "exp_diff": 1.34,
-    "exp_total": 56.58,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 0.7,
+    "exp_total": 55.71,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Superliga_MMTS_Kwidzyn_vs_Kielce.json",
@@ -314,9 +831,9 @@
     "liiga": "Superliga",
     "koti": "MMTS Kwidzyn",
     "vieras": "Kielce",
-    "exp_diff": -11.48,
-    "exp_total": 62.92,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -11.32,
+    "exp_total": 62.82,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Superliga_Legionowo_vs_Wisla_Plock.json",
@@ -325,9 +842,9 @@
     "liiga": "Superliga",
     "koti": "Legionowo",
     "vieras": "Wisla Plock",
-    "exp_diff": -12.42,
-    "exp_total": 56.77,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -11.91,
+    "exp_total": 56.33,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_SWEWomenAllsv_Kungalvs_W_vs_Redbergslids_W.json",
@@ -336,9 +853,9 @@
     "liiga": "SWEWomenAllsv",
     "koti": "Kungalvs W",
     "vieras": "Redbergslids W",
-    "exp_diff": 3.45,
-    "exp_total": 49.87,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 4.4,
+    "exp_total": 48.24,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_SWEWomenAllsv_Drott_Halmstad_W_vs_Kroppskultur_Dam_W.json",
@@ -347,9 +864,9 @@
     "liiga": "SWEWomenAllsv",
     "koti": "Drott Halmstad W",
     "vieras": "Kroppskultur Dam W",
-    "exp_diff": 0.18,
-    "exp_total": 56.3,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 0.24,
+    "exp_total": 56.36,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_SWEWomenAllsv_Alingsas_W_vs_Tyreso_W.json",
@@ -358,9 +875,9 @@
     "liiga": "SWEWomenAllsv",
     "koti": "Alingsas W",
     "vieras": "Tyreso W",
-    "exp_diff": 4.72,
-    "exp_total": 52.52,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 4.71,
+    "exp_total": 52.55,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_SWEAllsvenskan_Varberg_vs_Redbergslids.json",
@@ -369,9 +886,9 @@
     "liiga": "SWEAllsvenskan",
     "koti": "Varberg",
     "vieras": "Redbergslids",
-    "exp_diff": 2.11,
-    "exp_total": 57.01,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 2.0,
+    "exp_total": 56.39,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_SWEAllsvenskan_Torslanda_vs_Guif.json",
@@ -380,9 +897,9 @@
     "liiga": "SWEAllsvenskan",
     "koti": "Torslanda",
     "vieras": "Guif",
-    "exp_diff": -1.93,
-    "exp_total": 60.15,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -1.65,
+    "exp_total": 60.2,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_SWEAllsvenskan_Lund_vs_Kroppskultur.json",
@@ -392,8 +909,8 @@
     "koti": "Lund",
     "vieras": "Kroppskultur",
     "exp_diff": 0.75,
-    "exp_total": 58.12,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_total": 57.53,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_SWEAllsvenskan_Kungalvs_HK_vs_Drott.json",
@@ -402,9 +919,64 @@
     "liiga": "SWEAllsvenskan",
     "koti": "Kungalvs HK",
     "vieras": "Drott",
-    "exp_diff": 1.19,
-    "exp_total": 59.82,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 1.42,
+    "exp_total": 59.41,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_SVKExtraliga_Zahoraci_vs_SKP_Bratislava.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SVKExtraliga",
+    "koti": "Zahoraci",
+    "vieras": "SKP Bratislava",
+    "exp_diff": -0.07,
+    "exp_total": 62.7,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_SVKExtraliga_Presov_vs_Hlohovec.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SVKExtraliga",
+    "koti": "Presov",
+    "vieras": "Hlohovec",
+    "exp_diff": 13.07,
+    "exp_total": 62.54,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_SVKExtraliga_Povazska_Bystrica_vs_Modra.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SVKExtraliga",
+    "koti": "Povazska Bystrica",
+    "vieras": "Modra",
+    "exp_diff": 11.97,
+    "exp_total": 59.31,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_SVKExtraliga_Nove_Zamky_vs_Topolcany.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SVKExtraliga",
+    "koti": "Nove Zamky",
+    "vieras": "Topolcany",
+    "exp_diff": 3.08,
+    "exp_total": 61.09,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_SVKExtraliga_HK_Kosice_vs_Bojnice.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "SVKExtraliga",
+    "koti": "HK Kosice",
+    "vieras": "Bojnice",
+    "exp_diff": -4.62,
+    "exp_total": 62.34,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_SLO1Liga_Trimo_Trebnje_vs_Skofljica.json",
@@ -413,9 +985,9 @@
     "liiga": "SLO1Liga",
     "koti": "Trimo Trebnje",
     "vieras": "Skofljica",
-    "exp_diff": 9.52,
-    "exp_total": 62.68,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 9.17,
+    "exp_total": 62.14,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_SLO1Liga_Krka_vs_Ribnica.json",
@@ -424,9 +996,9 @@
     "liiga": "SLO1Liga",
     "koti": "Krka",
     "vieras": "Ribnica",
-    "exp_diff": 1.32,
-    "exp_total": 63.55,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 1.24,
+    "exp_total": 63.79,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_SLO1Liga_Jeruzalem_Ormoz_vs_Ajdovscina.json",
@@ -435,9 +1007,9 @@
     "liiga": "SLO1Liga",
     "koti": "Jeruzalem Ormoz",
     "vieras": "Ajdovscina",
-    "exp_diff": 0.5,
-    "exp_total": 61.06,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 1.87,
+    "exp_total": 61.32,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_ROMNationala_Teutonii_Ghimbav_vs_Potaissa_Turda.json",
@@ -446,9 +1018,9 @@
     "liiga": "ROMNationala",
     "koti": "Teutonii Ghimbav",
     "vieras": "Potaissa Turda",
-    "exp_diff": -7.48,
-    "exp_total": 60.88,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -7.19,
+    "exp_total": 60.44,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_ROMNationala_Buzau_vs_CSM_Constanta.json",
@@ -457,9 +1029,9 @@
     "liiga": "ROMNationala",
     "koti": "Buzau",
     "vieras": "CSM Constanta",
-    "exp_diff": 3.0,
-    "exp_total": 58.44,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 3.38,
+    "exp_total": 58.64,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_QHL_Zurich_vs_Wacker_Thun.json",
@@ -468,9 +1040,9 @@
     "liiga": "QHL",
     "koti": "Zurich",
     "vieras": "Wacker Thun",
-    "exp_diff": -0.65,
-    "exp_total": 60.95,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -0.83,
+    "exp_total": 60.76,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_QHL_Suhr_Aarau_vs_RTV_Basel.json",
@@ -479,9 +1051,9 @@
     "liiga": "QHL",
     "koti": "Suhr Aarau",
     "vieras": "RTV Basel",
-    "exp_diff": 1.36,
-    "exp_total": 56.74,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 0.57,
+    "exp_total": 57.3,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_QHL_Pfadi_Winterthur_vs_St_Gallen.json",
@@ -490,9 +1062,9 @@
     "liiga": "QHL",
     "koti": "Pfadi Winterthur",
     "vieras": "St. Gallen",
-    "exp_diff": 1.3,
-    "exp_total": 57.76,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 1.28,
+    "exp_total": 57.53,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_QHL_HC_Kriens_vs_Handball_Stafa.json",
@@ -501,9 +1073,9 @@
     "liiga": "QHL",
     "koti": "HC Kriens",
     "vieras": "Handball Stafa",
-    "exp_diff": 11.73,
-    "exp_total": 67.27,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 11.35,
+    "exp_total": 66.57,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_QHL_Bern_vs_Kadetten_Schaffhausen.json",
@@ -512,9 +1084,31 @@
     "liiga": "QHL",
     "koti": "Bern",
     "vieras": "Kadetten Schaffhausen",
-    "exp_diff": -3.44,
-    "exp_total": 61.27,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -4.28,
+    "exp_total": 61.68,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_Proligue_Valence_vs_Val_dOise.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Proligue",
+    "koti": "Valence",
+    "vieras": "Val d'Oise",
+    "exp_diff": 1.99,
+    "exp_total": 64.39,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_Proligue_Cherbourg_vs_Creteil.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "Proligue",
+    "koti": "Cherbourg",
+    "vieras": "Creteil",
+    "exp_diff": 1.26,
+    "exp_total": 62.52,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NORWomen1Div_Storhamar_2_W_vs_Asane_W.json",
@@ -523,9 +1117,9 @@
     "liiga": "NORWomen1Div",
     "koti": "Storhamar 2 W",
     "vieras": "Asane W",
-    "exp_diff": -1.08,
-    "exp_total": 54.99,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": -2.33,
+    "exp_total": 55.48,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NORWomen1Div_Stavanger_W_vs_Gjovik_W.json",
@@ -534,9 +1128,9 @@
     "liiga": "NORWomen1Div",
     "koti": "Stavanger W",
     "vieras": "Gjovik W",
-    "exp_diff": 2.08,
-    "exp_total": 62.7,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 0.8,
+    "exp_total": 62.03,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NORWomen1Div_Levanger_W_vs_Volda_W.json",
@@ -545,9 +1139,9 @@
     "liiga": "NORWomen1Div",
     "koti": "Levanger W",
     "vieras": "Volda W",
-    "exp_diff": 2.91,
-    "exp_total": 56.35,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 2.23,
+    "exp_total": 55.29,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NORWomen1Div_Kjelsas_W_vs_Byasen_2_W.json",
@@ -556,9 +1150,9 @@
     "liiga": "NORWomen1Div",
     "koti": "Kjelsas W",
     "vieras": "Byasen 2 W",
-    "exp_diff": 3.46,
-    "exp_total": 56.11,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 2.28,
+    "exp_total": 56.71,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NORWomen1Div_Haslum_W_vs_Trondheim_W.json",
@@ -567,9 +1161,9 @@
     "liiga": "NORWomen1Div",
     "koti": "Haslum W",
     "vieras": "Trondheim W",
-    "exp_diff": 4.44,
-    "exp_total": 56.73,
-    "arvio_ts": "2026-12-19 11:19:12"
+    "exp_diff": 4.07,
+    "exp_total": 56.5,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NORWomen1Div_Baekkelaget_W_vs_Fyllingen_W.json",
@@ -578,9 +1172,9 @@
     "liiga": "NORWomen1Div",
     "koti": "Baekkelaget W",
     "vieras": "Fyllingen W",
-    "exp_diff": 4.91,
-    "exp_total": 56.25,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 4.16,
+    "exp_total": 55.58,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NOR1DIV_Notteroy_vs_Lillestrom.json",
@@ -589,9 +1183,9 @@
     "liiga": "NOR1DIV",
     "koti": "Notteroy",
     "vieras": "Lillestrom",
-    "exp_diff": 2.11,
-    "exp_total": 61.33,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 2.15,
+    "exp_total": 60.9,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NOR1DIV_Nordstrand_vs_Bodo.json",
@@ -600,9 +1194,9 @@
     "liiga": "NOR1DIV",
     "koti": "Nordstrand",
     "vieras": "Bodo",
-    "exp_diff": 0.95,
-    "exp_total": 55.89,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 1.94,
+    "exp_total": 56.37,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NOR1DIV_Kragero_IF_vs_Asane.json",
@@ -611,9 +1205,20 @@
     "liiga": "NOR1DIV",
     "koti": "Kragero IF",
     "vieras": "Asane",
-    "exp_diff": -2.25,
-    "exp_total": 60.27,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -1.6,
+    "exp_total": 60.67,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_NOR1DIV_Halden_vs_Tiller.json",
+    "sport": "handball",
+    "pvm": "k",
+    "liiga": "NOR1DIV",
+    "koti": "Halden",
+    "vieras": "Tiller",
+    "exp_diff": 16.68,
+    "exp_total": 60.48,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NOR1DIV_Baekkelaget_vs_Varhaug.json",
@@ -622,9 +1227,9 @@
     "liiga": "NOR1DIV",
     "koti": "Baekkelaget",
     "vieras": "Varhaug",
-    "exp_diff": 1.77,
-    "exp_total": 61.1,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 1.23,
+    "exp_total": 60.42,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_NBI_Szigetszentmiklosi_vs_Eger.json",
@@ -633,9 +1238,9 @@
     "liiga": "NBI",
     "koti": "Szigetszentmiklosi",
     "vieras": "Eger",
-    "exp_diff": 5.4,
-    "exp_total": 57.66,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 5.46,
+    "exp_total": 57.95,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_KORHLeague_Incheon_City_vs_Hanam.json",
@@ -644,9 +1249,9 @@
     "liiga": "KORHLeague",
     "koti": "Incheon City",
     "vieras": "Hanam",
-    "exp_diff": 2.88,
-    "exp_total": 52.94,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 2.62,
+    "exp_total": 52.99,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_HonorPlata_Quabit_Guadalajara_vs_Anaitasuna.json",
@@ -655,9 +1260,9 @@
     "liiga": "HonorPlata",
     "koti": "Quabit Guadalajara",
     "vieras": "Anaitasuna",
-    "exp_diff": -0.62,
-    "exp_total": 58.83,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -1.06,
+    "exp_total": 59.74,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_HonorPlata_OAR_Coruna_vs_Oviedo.json",
@@ -666,9 +1271,9 @@
     "liiga": "HonorPlata",
     "koti": "OAR Coruna",
     "vieras": "Oviedo",
-    "exp_diff": 1.98,
-    "exp_total": 53.84,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 2.26,
+    "exp_total": 53.86,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_HonorPlata_Cisne_vs_Huesca.json",
@@ -677,9 +1282,9 @@
     "liiga": "HonorPlata",
     "koti": "Cisne",
     "vieras": "Huesca",
-    "exp_diff": -0.44,
-    "exp_total": 59.35,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -0.05,
+    "exp_total": 58.56,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_HonorPlata_Burgos_vs_Contazara_Zaragoza.json",
@@ -688,9 +1293,9 @@
     "liiga": "HonorPlata",
     "koti": "Burgos",
     "vieras": "Contazara Zaragoza",
-    "exp_diff": 5.04,
-    "exp_total": 56.64,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 4.86,
+    "exp_total": 56.08,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_HonorPlata_Benidorm_vs_BM_Sinfin.json",
@@ -699,9 +1304,9 @@
     "liiga": "HonorPlata",
     "koti": "Benidorm",
     "vieras": "BM Sinfin",
-    "exp_diff": 1.45,
-    "exp_total": 58.51,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 1.67,
+    "exp_total": 58.89,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Herreligaen_Skjern_vs_GOG.json",
@@ -710,9 +1315,9 @@
     "liiga": "Herreligaen",
     "koti": "Skjern",
     "vieras": "GOG",
-    "exp_diff": -0.08,
-    "exp_total": 62.31,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -0.49,
+    "exp_total": 62.65,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Herreligaen_Skive_vs_Fredericia.json",
@@ -721,9 +1326,9 @@
     "liiga": "Herreligaen",
     "koti": "Skive",
     "vieras": "Fredericia",
-    "exp_diff": -3.64,
-    "exp_total": 62.05,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -4.32,
+    "exp_total": 62.02,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Herreligaen_Ribe-Esbjerg_vs_Sonderjyske.json",
@@ -732,9 +1337,9 @@
     "liiga": "Herreligaen",
     "koti": "Ribe-Esbjerg",
     "vieras": "Sonderjyske",
-    "exp_diff": 0.62,
-    "exp_total": 61.79,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 0.49,
+    "exp_total": 61.75,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Herreligaen_Nordsjaelland_vs_Ringsted.json",
@@ -743,9 +1348,9 @@
     "liiga": "Herreligaen",
     "koti": "Nordsjaelland",
     "vieras": "Ringsted",
-    "exp_diff": 2.94,
-    "exp_total": 60.8,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 3.09,
+    "exp_total": 61.08,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Herreligaen_Mors_vs_Aalborg.json",
@@ -754,9 +1359,9 @@
     "liiga": "Herreligaen",
     "koti": "Mors",
     "vieras": "Aalborg",
-    "exp_diff": -4.4,
-    "exp_total": 63.21,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -4.67,
+    "exp_total": 62.85,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Herreligaen_Kolding_vs_Bjerringbro-Silkeborg.json",
@@ -765,9 +1370,9 @@
     "liiga": "Herreligaen",
     "koti": "Kolding",
     "vieras": "Bjerringbro/Silkeborg",
-    "exp_diff": -2.01,
-    "exp_total": 62.78,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -1.88,
+    "exp_total": 62.68,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Herreligaen_Holstebro_vs_Skanderborg_AGF.json",
@@ -776,9 +1381,9 @@
     "liiga": "Herreligaen",
     "koti": "Holstebro",
     "vieras": "Skanderborg AGF",
-    "exp_diff": 0.09,
-    "exp_total": 63.42,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 0.17,
+    "exp_total": 63.38,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_HBL_Rhein-Neckar_vs_Fuchse_Berlin.json",
@@ -787,9 +1392,9 @@
     "liiga": "HBL",
     "koti": "Rhein-Neckar",
     "vieras": "Fuchse Berlin",
-    "exp_diff": -3.72,
-    "exp_total": 64.37,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -3.7,
+    "exp_total": 64.33,
+    "arvio_ts": "2026-12-20 09:32:22"
   },
   {
     "file": "2026-12-19_HBL_Kiel_vs_MT_Melsungen.json",
@@ -798,9 +1403,9 @@
     "liiga": "HBL",
     "koti": "Kiel",
     "vieras": "MT Melsungen",
-    "exp_diff": 2.61,
-    "exp_total": 57.54,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 2.68,
+    "exp_total": 57.86,
+    "arvio_ts": "2026-12-20 09:32:22"
   },
   {
     "file": "2026-12-19_HBL_Hamburg_vs_Gummersbach.json",
@@ -809,9 +1414,9 @@
     "liiga": "HBL",
     "koti": "Hamburg",
     "vieras": "Gummersbach",
-    "exp_diff": -3.41,
-    "exp_total": 60.82,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -3.37,
+    "exp_total": 60.79,
+    "arvio_ts": "2026-12-20 09:32:22"
   },
   {
     "file": "2026-12-19_HBL_Goppingen_vs_HBW_Balingen-Weilstetten.json",
@@ -820,9 +1425,9 @@
     "liiga": "HBL",
     "koti": "Goppingen",
     "vieras": "HBW Balingen-Weilstetten",
-    "exp_diff": 0.31,
-    "exp_total": 55.37,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 0.93,
+    "exp_total": 55.77,
+    "arvio_ts": "2026-12-20 09:32:21"
   },
   {
     "file": "2026-12-19_Eliteserien_Sandnes_vs_Viking_TIF.json",
@@ -831,9 +1436,9 @@
     "liiga": "Eliteserien",
     "koti": "Sandnes",
     "vieras": "Viking TIF",
-    "exp_diff": -0.4,
-    "exp_total": 59.61,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 0.21,
+    "exp_total": 59.46,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Eliteserien_Kristiansand_vs_Sandefjord_TIF.json",
@@ -842,9 +1447,9 @@
     "liiga": "Eliteserien",
     "koti": "Kristiansand",
     "vieras": "Sandefjord TIF",
-    "exp_diff": 0.65,
-    "exp_total": 62.27,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 0.15,
+    "exp_total": 61.62,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Eliteserien_Elverum_vs_Bergen.json",
@@ -853,9 +1458,9 @@
     "liiga": "Eliteserien",
     "koti": "Elverum",
     "vieras": "Bergen",
-    "exp_diff": 6.48,
-    "exp_total": 60.95,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 7.47,
+    "exp_total": 61.43,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Eliteserien_Drammen_vs_Fjellhammer.json",
@@ -864,9 +1469,9 @@
     "liiga": "Eliteserien",
     "koti": "Drammen",
     "vieras": "Fjellhammer",
-    "exp_diff": -1.35,
-    "exp_total": 56.21,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -1.2,
+    "exp_total": 55.48,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Eliteserien_Bergsoy_vs_Naerbo.json",
@@ -875,9 +1480,9 @@
     "liiga": "Eliteserien",
     "koti": "Bergsoy",
     "vieras": "Naerbo",
-    "exp_diff": -3.8,
-    "exp_total": 58.73,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -2.22,
+    "exp_total": 59.52,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Eliteserien_Arendal_vs_Follo.json",
@@ -886,9 +1491,9 @@
     "liiga": "Eliteserien",
     "koti": "Arendal",
     "vieras": "Follo",
-    "exp_diff": 2.85,
-    "exp_total": 58.34,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 2.36,
+    "exp_total": 58.27,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_DEN1DIV_Vendsyssel_vs_Stoholm.json",
@@ -897,9 +1502,20 @@
     "liiga": "DEN1DIV",
     "koti": "Vendsyssel",
     "vieras": "Stoholm",
-    "exp_diff": 6.51,
-    "exp_total": 58.26,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 6.18,
+    "exp_total": 58.45,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_DEN1DIV_Tonder_vs_Sydhavsoerne.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "DEN1DIV",
+    "koti": "Tonder",
+    "vieras": "Sydhavsoerne",
+    "exp_diff": 1.65,
+    "exp_total": 57.74,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_DEN1DIV_Odder_vs_HOJ.json",
@@ -908,9 +1524,9 @@
     "liiga": "DEN1DIV",
     "koti": "Odder",
     "vieras": "HOJ",
-    "exp_diff": -7.48,
-    "exp_total": 62.37,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -7.11,
+    "exp_total": 62.92,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_DEN1DIV_Norddjurs_vs_Grindsted.json",
@@ -919,9 +1535,20 @@
     "liiga": "DEN1DIV",
     "koti": "Norddjurs",
     "vieras": "Grindsted",
-    "exp_diff": 1.39,
-    "exp_total": 61.73,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 0.85,
+    "exp_total": 63.27,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_DEN1DIV_Koge_vs_Aarhus_Handbold.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "DEN1DIV",
+    "koti": "Koge",
+    "vieras": "Aarhus Handbold",
+    "exp_diff": -1.46,
+    "exp_total": 60.98,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_CZEExtraliga_Zubri_vs_Plzen.json",
@@ -930,9 +1557,20 @@
     "liiga": "CZEExtraliga",
     "koti": "Zubri",
     "vieras": "Plzen",
-    "exp_diff": -0.82,
-    "exp_total": 58.56,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -0.61,
+    "exp_total": 58.73,
+    "arvio_ts": "2026-12-21 17:03:50"
+  },
+  {
+    "file": "2026-12-19_CZEExtraliga_Zlin_vs_Dukla_Prague.json",
+    "sport": "handball",
+    "pvm": "2026-12-19",
+    "liiga": "CZEExtraliga",
+    "koti": "Zlin",
+    "vieras": "Dukla Prague",
+    "exp_diff": -7.4,
+    "exp_total": 60.8,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_CZEExtraliga_Nove_Veseli_vs_Strakonice.json",
@@ -941,9 +1579,9 @@
     "liiga": "CZEExtraliga",
     "koti": "Nove Veseli",
     "vieras": "Strakonice",
-    "exp_diff": 6.16,
-    "exp_total": 59.16,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 5.86,
+    "exp_total": 59.34,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_CZEExtraliga_Brno_vs_Jicin.json",
@@ -952,9 +1590,9 @@
     "liiga": "CZEExtraliga",
     "koti": "Brno",
     "vieras": "Jicin",
-    "exp_diff": 5.08,
-    "exp_total": 58.3,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 5.06,
+    "exp_total": 58.49,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Andebol1_Vitoria_SC_vs_Povoa.json",
@@ -963,9 +1601,9 @@
     "liiga": "Andebol1",
     "koti": "Vitoria SC",
     "vieras": "Povoa",
-    "exp_diff": -1.68,
-    "exp_total": 58.52,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -1.94,
+    "exp_total": 58.66,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Andebol1_Carvalhos_vs_Sporting.json",
@@ -974,9 +1612,9 @@
     "liiga": "Andebol1",
     "koti": "Carvalhos",
     "vieras": "Sporting",
-    "exp_diff": -18.19,
-    "exp_total": 66.41,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": -18.04,
+    "exp_total": 66.12,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Andebol1_Benfica_vs_ABC_Braga.json",
@@ -985,9 +1623,9 @@
     "liiga": "Andebol1",
     "koti": "Benfica",
     "vieras": "ABC Braga",
-    "exp_diff": 7.49,
-    "exp_total": 60.34,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 8.11,
+    "exp_total": 61.2,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Andebol1_Belenenses_vs_Avanca.json",
@@ -996,9 +1634,9 @@
     "liiga": "Andebol1",
     "koti": "Belenenses",
     "vieras": "Avanca",
-    "exp_diff": 3.29,
-    "exp_total": 57.37,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 3.69,
+    "exp_total": 56.94,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Andebol1_Aguas_Santas_vs_Santo_Tirso.json",
@@ -1007,9 +1645,9 @@
     "liiga": "Andebol1",
     "koti": "Aguas Santas",
     "vieras": "Santo Tirso",
-    "exp_diff": 5.63,
-    "exp_total": 54.2,
-    "arvio_ts": "2026-12-19 11:20:34"
+    "exp_diff": 5.29,
+    "exp_total": 53.85,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Aktialiiga_SIF_vs_HIFK.json",
@@ -1018,9 +1656,9 @@
     "liiga": "Aktialiiga",
     "koti": "SIF",
     "vieras": "HIFK",
-    "exp_diff": -9.68,
-    "exp_total": 60.97,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -9.64,
+    "exp_total": 60.42,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Aktialiiga_EIF_vs_Dicken.json",
@@ -1029,9 +1667,9 @@
     "liiga": "Aktialiiga",
     "koti": "EIF",
     "vieras": "Dicken",
-    "exp_diff": -1.82,
-    "exp_total": 59.15,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -0.22,
+    "exp_total": 58.42,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_Aktialiiga_BK-46_vs_AIFK.json",
@@ -1040,9 +1678,9 @@
     "liiga": "Aktialiiga",
     "koti": "BK-46",
     "vieras": "AIFK",
-    "exp_diff": 17.78,
-    "exp_total": 61.74,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 18.25,
+    "exp_total": 62.49,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_ASOBAL_Villa_de_Aranda_vs_La_Rioja.json",
@@ -1051,9 +1689,9 @@
     "liiga": "ASOBAL",
     "koti": "Villa de Aranda",
     "vieras": "La Rioja",
-    "exp_diff": -1.94,
-    "exp_total": 62.05,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -1.72,
+    "exp_total": 62.65,
+    "arvio_ts": "2026-12-20 09:32:22"
   },
   {
     "file": "2026-12-19_ASOBAL_Puerto_Sagunto_vs_Morrazo_Cangas.json",
@@ -1062,9 +1700,9 @@
     "liiga": "ASOBAL",
     "koti": "Puerto Sagunto",
     "vieras": "Morrazo Cangas",
-    "exp_diff": 0.37,
-    "exp_total": 56.91,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 1.08,
+    "exp_total": 56.54,
+    "arvio_ts": "2026-12-20 09:32:22"
   },
   {
     "file": "2026-12-19_ASOBAL_Puente_Genil_vs_Caserio_Ciudad_Real.json",
@@ -1073,9 +1711,9 @@
     "liiga": "ASOBAL",
     "koti": "Puente Genil",
     "vieras": "Caserio Ciudad Real",
-    "exp_diff": 0.01,
-    "exp_total": 58.5,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -0.11,
+    "exp_total": 58.13,
+    "arvio_ts": "2026-12-20 09:32:22"
   },
   {
     "file": "2026-12-19_ASOBAL_Proin_Sevilla_vs_Atl_Valladolid.json",
@@ -1084,9 +1722,9 @@
     "liiga": "ASOBAL",
     "koti": "Proin Sevilla",
     "vieras": "Atl. Valladolid",
-    "exp_diff": -0.75,
-    "exp_total": 62.56,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 0.53,
+    "exp_total": 61.64,
+    "arvio_ts": "2026-12-20 09:32:22"
   },
   {
     "file": "2026-12-19_ASOBAL_Nava_vs_Horneo_Alicante.json",
@@ -1095,9 +1733,9 @@
     "liiga": "ASOBAL",
     "koti": "Nava",
     "vieras": "Horneo Alicante",
-    "exp_diff": -1.43,
-    "exp_total": 62.29,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -1.33,
+    "exp_total": 62.3,
+    "arvio_ts": "2026-12-20 09:32:22"
   },
   {
     "file": "2026-12-19_ASOBAL_Cuenca_vs_CD_Bidasoa_Irun.json",
@@ -1106,9 +1744,9 @@
     "liiga": "ASOBAL",
     "koti": "Cuenca",
     "vieras": "CD Bidasoa Irun",
-    "exp_diff": -2.71,
-    "exp_total": 62.24,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -2.28,
+    "exp_total": 62.61,
+    "arvio_ts": "2026-12-20 09:32:22"
   },
   {
     "file": "2026-12-19_ASOBAL_Barcelona_vs_Ademar.json",
@@ -1117,9 +1755,9 @@
     "liiga": "ASOBAL",
     "koti": "Barcelona",
     "vieras": "Ademar",
-    "exp_diff": 14.03,
-    "exp_total": 68.43,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 14.16,
+    "exp_total": 68.67,
+    "arvio_ts": "2026-12-20 09:32:22"
   },
   {
     "file": "2026-12-19_2BL_N-Lubbecke_vs_Nordhorn-Lingen.json",
@@ -1128,9 +1766,9 @@
     "liiga": "2BL",
     "koti": "N-Lubbecke",
     "vieras": "Nordhorn-Lingen",
-    "exp_diff": -0.06,
-    "exp_total": 57.18,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 0.27,
+    "exp_total": 57.14,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_2BL_Ludwigshafen_vs_Emsdetten.json",
@@ -1139,9 +1777,9 @@
     "liiga": "2BL",
     "koti": "Ludwigshafen",
     "vieras": "Emsdetten",
-    "exp_diff": -0.69,
-    "exp_total": 58.01,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -0.87,
+    "exp_total": 58.65,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_2BL_Leipzig_vs_Potsdam.json",
@@ -1150,9 +1788,9 @@
     "liiga": "2BL",
     "koti": "Leipzig",
     "vieras": "Potsdam",
-    "exp_diff": 1.93,
-    "exp_total": 59.99,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": 2.75,
+    "exp_total": 60.31,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_2BL_Huttenberg_vs_Hagen.json",
@@ -1161,9 +1799,9 @@
     "liiga": "2BL",
     "koti": "Huttenberg",
     "vieras": "Hagen",
-    "exp_diff": -1.15,
-    "exp_total": 61.44,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -1.1,
+    "exp_total": 61.26,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_2BL_Hamm-Westfalen_vs_Ferndorf.json",
@@ -1172,9 +1810,9 @@
     "liiga": "2BL",
     "koti": "Hamm-Westfalen",
     "vieras": "Ferndorf",
-    "exp_diff": -0.32,
-    "exp_total": 58.03,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -0.95,
+    "exp_total": 58.27,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-19_2BL_Essen_vs_Lubeck-Schwartau.json",
@@ -1183,9 +1821,9 @@
     "liiga": "2BL",
     "koti": "Essen",
     "vieras": "Lubeck-Schwartau",
-    "exp_diff": -1.58,
-    "exp_total": 61.2,
-    "arvio_ts": "2026-12-19 11:20:33"
+    "exp_diff": -1.34,
+    "exp_total": 60.9,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_Superliga_Piotrkowianin_Piotrkow_vs_Chrobry_Glogow.json",
@@ -1194,9 +1832,9 @@
     "liiga": "Superliga",
     "koti": "Piotrkowianin Piotrkow",
     "vieras": "Chrobry Glogow",
-    "exp_diff": -7.75,
-    "exp_total": 60.17,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -7.74,
+    "exp_total": 60.28,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_Starligue_Toulouse_vs_Nantes.json",
@@ -1207,7 +1845,7 @@
     "vieras": "Nantes",
     "exp_diff": -5.67,
     "exp_total": 62.45,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_Starligue_PSG_vs_Cesson_Rennes-Metropole.json",
@@ -1218,7 +1856,7 @@
     "vieras": "Cesson Rennes-Metropole",
     "exp_diff": 9.1,
     "exp_total": 62.23,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_SWEAllsvenskan_IFK_Ystads_vs_Vasteras_Irsta_HF.json",
@@ -1227,9 +1865,9 @@
     "liiga": "SWEAllsvenskan",
     "koti": "IFK Ystads",
     "vieras": "Vasteras Irsta HF",
-    "exp_diff": 1.41,
-    "exp_total": 60.03,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 1.47,
+    "exp_total": 60.09,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_SLO1Liga_Slovan_vs_Ivancna_Gorica.json",
@@ -1238,9 +1876,9 @@
     "liiga": "SLO1Liga",
     "koti": "Slovan",
     "vieras": "Ivancna Gorica",
-    "exp_diff": 7.66,
-    "exp_total": 62.95,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 7.76,
+    "exp_total": 62.9,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_ROMNationala_Din_Bucuresti_vs_Suceava.json",
@@ -1249,9 +1887,9 @@
     "liiga": "ROMNationala",
     "koti": "Din. Bucuresti",
     "vieras": "Suceava",
-    "exp_diff": 8.82,
+    "exp_diff": 8.87,
     "exp_total": 62.62,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_ROMNationala_Din._Bucuresti_vs_Suceava.json",
@@ -1271,9 +1909,9 @@
     "liiga": "Proligue",
     "koti": "Val d'Oise",
     "vieras": "Cournon d'Auvergne",
-    "exp_diff": -1.66,
-    "exp_total": 63.77,
-    "arvio_ts": "2026-12-19 11:20:31"
+    "exp_diff": -1.63,
+    "exp_total": 63.74,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_Proligue_Massy_Essonne_vs_Besancon.json",
@@ -1282,9 +1920,9 @@
     "liiga": "Proligue",
     "koti": "Massy Essonne",
     "vieras": "Besancon",
-    "exp_diff": -1.56,
-    "exp_total": 63.54,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -1.45,
+    "exp_total": 63.75,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_Proligue_Ivry_vs_Cherbourg.json",
@@ -1293,9 +1931,9 @@
     "liiga": "Proligue",
     "koti": "Ivry",
     "vieras": "Cherbourg",
-    "exp_diff": 1.81,
-    "exp_total": 61.26,
-    "arvio_ts": "2026-12-19 11:20:31"
+    "exp_diff": 1.83,
+    "exp_total": 61.23,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_Proligue_Frontignan_vs_Istres.json",
@@ -1304,9 +1942,9 @@
     "liiga": "Proligue",
     "koti": "Frontignan",
     "vieras": "Istres",
-    "exp_diff": -4.07,
-    "exp_total": 61.66,
-    "arvio_ts": "2026-12-19 11:20:31"
+    "exp_diff": -4.06,
+    "exp_total": 61.63,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_Proligue_Draguignan_Var_vs_Pontault.json",
@@ -1315,9 +1953,9 @@
     "liiga": "Proligue",
     "koti": "Draguignan Var",
     "vieras": "Pontault",
-    "exp_diff": -5.99,
-    "exp_total": 60.57,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -5.96,
+    "exp_total": 60.56,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_Proligue_Dijon_vs_Valence.json",
@@ -1326,9 +1964,9 @@
     "liiga": "Proligue",
     "koti": "Dijon",
     "vieras": "Valence",
-    "exp_diff": 5.84,
-    "exp_total": 60.24,
-    "arvio_ts": "2026-12-19 11:20:31"
+    "exp_diff": 6.19,
+    "exp_total": 60.68,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_Proligue_Creteil_vs_Saintes.json",
@@ -1337,9 +1975,9 @@
     "liiga": "Proligue",
     "koti": "Creteil",
     "vieras": "Saintes",
-    "exp_diff": 3.53,
-    "exp_total": 63.2,
-    "arvio_ts": "2026-12-19 11:20:31"
+    "exp_diff": 3.56,
+    "exp_total": 63.17,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_NBI_Csurgoi_vs_Veszprem.json",
@@ -1348,9 +1986,9 @@
     "liiga": "NBI",
     "koti": "Csurgoi",
     "vieras": "Veszprem",
-    "exp_diff": -10.26,
-    "exp_total": 62.16,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -10.2,
+    "exp_total": 62.37,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_KORHLeague_Doosan_vs_Sangmu.json",
@@ -1359,9 +1997,9 @@
     "liiga": "KORHLeague",
     "koti": "Doosan",
     "vieras": "Sangmu",
-    "exp_diff": 5.25,
-    "exp_total": 51.27,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 3.44,
+    "exp_total": 51.64,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_KORHLeague_Chungnam_Athletic_vs_SK_Hawks.json",
@@ -1370,9 +2008,9 @@
     "liiga": "KORHLeague",
     "koti": "Chungnam Athletic",
     "vieras": "SK Hawks",
-    "exp_diff": -2.69,
-    "exp_total": 49.15,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -3.61,
+    "exp_total": 48.62,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_HLA_Voslauer_vs_Alpla_Hard.json",
@@ -1381,9 +2019,9 @@
     "liiga": "HLA",
     "koti": "Voslauer",
     "vieras": "Alpla Hard",
-    "exp_diff": 0.87,
-    "exp_total": 58.84,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 0.46,
+    "exp_total": 58.2,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_HLA_Linz_vs_Atzgersdorf.json",
@@ -1392,9 +2030,9 @@
     "liiga": "HLA",
     "koti": "Linz",
     "vieras": "Atzgersdorf",
-    "exp_diff": 8.23,
-    "exp_total": 58.54,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 6.86,
+    "exp_total": 59.11,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_HLA_Krems_vs_Fuchse.json",
@@ -1403,9 +2041,9 @@
     "liiga": "HLA",
     "koti": "Krems",
     "vieras": "Fuchse",
-    "exp_diff": 2.14,
-    "exp_total": 60.95,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 1.27,
+    "exp_total": 61.14,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_HLA_Ferlach_vs_Bregenz.json",
@@ -1414,9 +2052,9 @@
     "liiga": "HLA",
     "koti": "Ferlach",
     "vieras": "Bregenz",
-    "exp_diff": 1.1,
-    "exp_total": 59.74,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 0.9,
+    "exp_total": 59.24,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_HLA_Barnbach-K_vs_Handball_Tirol.json",
@@ -1425,9 +2063,9 @@
     "liiga": "HLA",
     "koti": "Barnbach/K.",
     "vieras": "Handball Tirol",
-    "exp_diff": -0.22,
-    "exp_total": 57.51,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -0.65,
+    "exp_total": 57.52,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_HLA_Aon_Fivers_vs_HSG_Graz.json",
@@ -1436,9 +2074,9 @@
     "liiga": "HLA",
     "koti": "Aon Fivers",
     "vieras": "HSG Graz",
-    "exp_diff": 4.54,
-    "exp_total": 66.81,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 4.39,
+    "exp_total": 66.85,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_DEN1DIV_Raekker_Molle_vs_Midtjylland.json",
@@ -1447,9 +2085,9 @@
     "liiga": "DEN1DIV",
     "koti": "Raekker Molle",
     "vieras": "Midtjylland",
-    "exp_diff": -0.16,
+    "exp_diff": -0.18,
     "exp_total": 59.55,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_DEN1DIV_Lemvig_vs_Aarhus_Handbold.json",
@@ -1458,9 +2096,9 @@
     "liiga": "DEN1DIV",
     "koti": "Lemvig",
     "vieras": "Aarhus Handbold",
-    "exp_diff": 1.09,
-    "exp_total": 61.6,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 1.07,
+    "exp_total": 61.56,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_CZEExtraliga_Koprivnice_vs_Karvina.json",
@@ -1469,9 +2107,9 @@
     "liiga": "CZEExtraliga",
     "koti": "Koprivnice",
     "vieras": "Karvina",
-    "exp_diff": -6.47,
-    "exp_total": 58.46,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": -6.49,
+    "exp_total": 58.44,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_CROPremijer_RK_Zagreb_vs_Ardiaei.json",
@@ -1480,9 +2118,9 @@
     "liiga": "CROPremijer",
     "koti": "RK Zagreb",
     "vieras": "Ardiaei",
-    "exp_diff": 13.77,
-    "exp_total": 58.56,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "exp_diff": 13.85,
+    "exp_total": 58.5,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_ArkusLiga_Dubocica_vs_Vojvodina.json",
@@ -1493,7 +2131,7 @@
     "vieras": "Vojvodina",
     "exp_diff": -4.36,
     "exp_total": 60.9,
-    "arvio_ts": "2026-12-19 11:20:32"
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-18_ASOBAL_Granollers_vs_Torrelavega.json",
@@ -1502,9 +2140,9 @@
     "liiga": "ASOBAL",
     "koti": "Granollers",
     "vieras": "Torrelavega",
-    "exp_diff": -0.75,
-    "exp_total": 62.53,
-    "arvio_ts": "2026-12-19 11:20:31"
+    "exp_diff": -0.66,
+    "exp_total": 62.54,
+    "arvio_ts": "2026-12-20 09:32:21"
   },
   {
     "file": "2026-12-17_Handbollsligan_Helsingborg_vs_Malmo.json",
@@ -1513,9 +2151,9 @@
     "liiga": "Handbollsligan",
     "koti": "Helsingborg",
     "vieras": "Malmo",
-    "exp_diff": -0.71,
-    "exp_total": 61.73,
-    "arvio_ts": "2026-12-19 11:20:31"
+    "exp_diff": -0.67,
+    "exp_total": 61.53,
+    "arvio_ts": "2026-12-21 17:03:50"
   },
   {
     "file": "2026-12-17_HBL_Flensburg-H_vs_Goppingen.json",
@@ -1524,8 +2162,8 @@
     "liiga": "HBL",
     "koti": "Flensburg-H.",
     "vieras": "Goppingen",
-    "exp_diff": 5.66,
-    "exp_total": 64.22,
-    "arvio_ts": "2026-12-19 11:20:31"
+    "exp_diff": 5.46,
+    "exp_total": 64.36,
+    "arvio_ts": "2026-12-20 09:32:21"
   }
 ]

@@ -1,0 +1,264 @@
+{
+  "sport": "handball",
+  "pvm": "2026-12-20",
+  "liiga": "Superliga",
+  "koti": "Slask Wroclaw",
+  "vieras": "Wybrzeze Gdansk",
+  "arvio_ts": "2026-12-21 17:03:50",
+  "exp_koti": 28.64,
+  "exp_vieras": 33.81,
+  "exp_diff": -5.16,
+  "exp_total": 62.18,
+  "sigma_d": 4.57,
+  "sigma_t": 5.99,
+  "p_H": 0.1025,
+  "p_D": 0.0899,
+  "p_A": 0.8076,
+  "fair_H": 9.75,
+  "fair_D": 11.13,
+  "fair_A": 1.24,
+  "p_ml_H": 0.1126,
+  "p_ml_A": 0.8874,
+  "fair_ml_H": 8.88,
+  "fair_ml_A": 1.13,
+  "ah_line": 5.0,
+  "ah_grid": [
+    {
+      "ah": 2.0,
+      "p_H": 0.2112,
+      "p_A": 0.7202,
+      "p_push": 0.0686,
+      "fair_H": 4.41,
+      "fair_A": 1.29,
+      "main": false
+    },
+    {
+      "ah": 2.5,
+      "p_H": 0.2798,
+      "p_A": 0.7202,
+      "p_push": 0.0,
+      "fair_H": 3.57,
+      "fair_A": 1.39,
+      "main": false
+    },
+    {
+      "ah": 3.0,
+      "p_H": 0.2798,
+      "p_A": 0.6422,
+      "p_push": 0.078,
+      "fair_H": 3.3,
+      "fair_A": 1.44,
+      "main": false
+    },
+    {
+      "ah": 3.5,
+      "p_H": 0.3578,
+      "p_A": 0.6422,
+      "p_push": 0.0,
+      "fair_H": 2.8,
+      "fair_A": 1.56,
+      "main": false
+    },
+    {
+      "ah": 4.0,
+      "p_H": 0.3578,
+      "p_A": 0.5578,
+      "p_push": 0.0844,
+      "fair_H": 2.56,
+      "fair_A": 1.64,
+      "main": false
+    },
+    {
+      "ah": 4.5,
+      "p_H": 0.4422,
+      "p_A": 0.5578,
+      "p_push": 0.0,
+      "fair_H": 2.26,
+      "fair_A": 1.79,
+      "main": false
+    },
+    {
+      "ah": 5.0,
+      "p_H": 0.4422,
+      "p_A": 0.4707,
+      "p_push": 0.0871,
+      "fair_H": 2.06,
+      "fair_A": 1.94,
+      "main": true
+    },
+    {
+      "ah": 5.5,
+      "p_H": 0.5293,
+      "p_A": 0.4707,
+      "p_push": 0.0,
+      "fair_H": 1.89,
+      "fair_A": 2.12,
+      "main": false
+    },
+    {
+      "ah": 6.0,
+      "p_H": 0.5293,
+      "p_A": 0.385,
+      "p_push": 0.0857,
+      "fair_H": 1.73,
+      "fair_A": 2.37,
+      "main": false
+    },
+    {
+      "ah": 6.5,
+      "p_H": 0.615,
+      "p_A": 0.385,
+      "p_push": 0.0,
+      "fair_H": 1.63,
+      "fair_A": 2.6,
+      "main": false
+    },
+    {
+      "ah": 7.0,
+      "p_H": 0.615,
+      "p_A": 0.3045,
+      "p_push": 0.0804,
+      "fair_H": 1.5,
+      "fair_A": 3.02,
+      "main": false
+    },
+    {
+      "ah": 7.5,
+      "p_H": 0.6955,
+      "p_A": 0.3045,
+      "p_push": 0.0,
+      "fair_H": 1.44,
+      "fair_A": 3.28,
+      "main": false
+    },
+    {
+      "ah": 8.0,
+      "p_H": 0.6955,
+      "p_A": 0.2326,
+      "p_push": 0.072,
+      "fair_H": 1.33,
+      "fair_A": 3.99,
+      "main": false
+    }
+  ],
+  "ou_line": 62.0,
+  "ou_grid": [
+    {
+      "ou": 59.0,
+      "p_over": 0.6727,
+      "p_under": 0.2695,
+      "p_push": 0.0578,
+      "fair_over": 1.4,
+      "fair_under": 3.5,
+      "main": false
+    },
+    {
+      "ou": 59.5,
+      "p_over": 0.6727,
+      "p_under": 0.3273,
+      "p_push": 0.0,
+      "fair_over": 1.49,
+      "fair_under": 3.06,
+      "main": false
+    },
+    {
+      "ou": 60.0,
+      "p_over": 0.6104,
+      "p_under": 0.3273,
+      "p_push": 0.0623,
+      "fair_over": 1.54,
+      "fair_under": 2.86,
+      "main": false
+    },
+    {
+      "ou": 60.5,
+      "p_over": 0.6104,
+      "p_under": 0.3896,
+      "p_push": 0.0,
+      "fair_over": 1.64,
+      "fair_under": 2.57,
+      "main": false
+    },
+    {
+      "ou": 61.0,
+      "p_over": 0.5451,
+      "p_under": 0.3896,
+      "p_push": 0.0653,
+      "fair_over": 1.71,
+      "fair_under": 2.4,
+      "main": false
+    },
+    {
+      "ou": 61.5,
+      "p_over": 0.5451,
+      "p_under": 0.4549,
+      "p_push": 0.0,
+      "fair_over": 1.83,
+      "fair_under": 2.2,
+      "main": false
+    },
+    {
+      "ou": 62.0,
+      "p_over": 0.4786,
+      "p_under": 0.4549,
+      "p_push": 0.0665,
+      "fair_over": 1.95,
+      "fair_under": 2.05,
+      "main": true
+    },
+    {
+      "ou": 62.5,
+      "p_over": 0.4786,
+      "p_under": 0.5214,
+      "p_push": 0.0,
+      "fair_over": 2.09,
+      "fair_under": 1.92,
+      "main": false
+    },
+    {
+      "ou": 63.0,
+      "p_over": 0.4127,
+      "p_under": 0.5214,
+      "p_push": 0.0659,
+      "fair_over": 2.26,
+      "fair_under": 1.79,
+      "main": false
+    },
+    {
+      "ou": 63.5,
+      "p_over": 0.4127,
+      "p_under": 0.5873,
+      "p_push": 0.0,
+      "fair_over": 2.42,
+      "fair_under": 1.7,
+      "main": false
+    },
+    {
+      "ou": 64.0,
+      "p_over": 0.3492,
+      "p_under": 0.5873,
+      "p_push": 0.0635,
+      "fair_over": 2.68,
+      "fair_under": 1.59,
+      "main": false
+    },
+    {
+      "ou": 64.5,
+      "p_over": 0.3492,
+      "p_under": 0.6508,
+      "p_push": 0.0,
+      "fair_over": 2.86,
+      "fair_under": 1.54,
+      "main": false
+    },
+    {
+      "ou": 65.0,
+      "p_over": 0.2896,
+      "p_under": 0.6508,
+      "p_push": 0.0596,
+      "fair_over": 3.25,
+      "fair_under": 1.44,
+      "main": false
+    }
+  ]
+}
