@@ -132,6 +132,17 @@
     "arvio_ts": "2026-12-23 00:05:14"
   },
   {
+    "file": "2026-12-23_ASOBAL_Ademar_vs_Proin_Sevilla.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "ASOBAL",
+    "koti": "Ademar",
+    "vieras": "Proin Sevilla",
+    "exp_diff": 0.17,
+    "exp_total": 65.71,
+    "arvio_ts": "2026-12-23 00:05:26"
+  },
+  {
     "file": "2026-12-23_2BL_Nordhorn-Lingen_vs_Leipzig.json",
     "sport": "handball",
     "pvm": "2026-12-23",
