@@ -39,9 +39,9 @@
     "liiga": "Starligue",
     "koti": "PSG",
     "vieras": "Nimes",
-    "exp_diff": 7.6,
-    "exp_total": 62.3,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": 7.64,
+    "exp_total": 62.35,
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-23_Starligue_Chartres_vs_Selestat.json",
@@ -50,9 +50,9 @@
     "liiga": "Starligue",
     "koti": "Chartres",
     "vieras": "Selestat",
-    "exp_diff": -0.7,
-    "exp_total": 60.7,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": -0.67,
+    "exp_total": 60.76,
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-23_HBL_Stuttgart_vs_HBW_Balingen-Weilstetten.json",
