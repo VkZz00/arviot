@@ -248,9 +248,9 @@
     "liiga": "SWEAllsvenskan",
     "koti": "Redbergslids",
     "vieras": "Torslanda",
-    "exp_diff": -0.02,
-    "exp_total": 59.16,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": -0.19,
+    "exp_total": 59.33,
+    "arvio_ts": "2026-12-23 00:04:22"
   },
   {
     "file": "2026-12-22_Proligue_Saintes_vs_Draguignan_Var.json",
@@ -281,9 +281,9 @@
     "liiga": "Proligue",
     "koti": "Pau Billere",
     "vieras": "Frontignan",
-    "exp_diff": 5.1,
-    "exp_total": 63.25,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": 5.14,
+    "exp_total": 63.35,
+    "arvio_ts": "2026-12-23 00:04:22"
   },
   {
     "file": "2026-12-22_Proligue_Istres_vs_Dijon.json",
@@ -446,9 +446,9 @@
     "liiga": "ASOBAL",
     "koti": "Villa de Aranda",
     "vieras": "Granollers",
-    "exp_diff": -0.64,
-    "exp_total": 62.38,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": -0.86,
+    "exp_total": 62.49,
+    "arvio_ts": "2026-12-23 00:04:22"
   },
   {
     "file": "2026-12-22_ASOBAL_Torrelavega_vs_Barcelona.json",
@@ -512,9 +512,9 @@
     "liiga": "Herreligaen",
     "koti": "Kolding",
     "vieras": "Mors",
-    "exp_diff": -0.58,
-    "exp_total": 63.16,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": -0.4,
+    "exp_total": 63.63,
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-21_SVKExtraliga_Modra_vs_HK_Kosice.json",
