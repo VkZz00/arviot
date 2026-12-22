@@ -121,6 +121,17 @@
     "arvio_ts": "2026-12-23 00:04:23"
   },
   {
+    "file": "2026-12-23_ASOBAL_Caserio_Ciudad_Real_vs_Puerto_Sagunto.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "ASOBAL",
+    "koti": "Caserio Ciudad Real",
+    "vieras": "Puerto Sagunto",
+    "exp_diff": 2.27,
+    "exp_total": 57.18,
+    "arvio_ts": "2026-12-23 00:05:51"
+  },
+  {
     "file": "2026-12-23_ASOBAL_Caserio_Ciudad_Real_vs_Puente_Genil.json",
     "sport": "handball",
     "pvm": "2026-12-23",
