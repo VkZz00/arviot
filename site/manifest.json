@@ -121,6 +121,17 @@
     "arvio_ts": "2026-12-23 00:04:23"
   },
   {
+    "file": "2026-12-23_ASOBAL_CD_Bidasoa_Irun_vs_Atl_Valladolid.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "ASOBAL",
+    "koti": "CD Bidasoa Irun",
+    "vieras": "Atl. Valladolid",
+    "exp_diff": 2.68,
+    "exp_total": 61.63,
+    "arvio_ts": "2026-12-23 00:05:14"
+  },
+  {
     "file": "2026-12-23_2BL_Nordhorn-Lingen_vs_Leipzig.json",
     "sport": "handball",
     "pvm": "2026-12-23",
