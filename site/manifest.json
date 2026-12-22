@@ -61,9 +61,9 @@
     "liiga": "HBL",
     "koti": "Stuttgart",
     "vieras": "HBW Balingen-Weilstetten",
-    "exp_diff": 1.99,
-    "exp_total": 56.26,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": 2.12,
+    "exp_total": 56.17,
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-23_HBL_MT_Melsungen_vs_Rhein-Neckar.json",
@@ -127,9 +127,9 @@
     "liiga": "2BL",
     "koti": "Nordhorn-Lingen",
     "vieras": "Leipzig",
-    "exp_diff": -1.62,
-    "exp_total": 61.17,
-    "arvio_ts": "2026-12-22 19:26:13"
+    "exp_diff": -1.65,
+    "exp_total": 61.16,
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-23_2BL_Minden_vs_Dormagen.json",
@@ -160,9 +160,9 @@
     "liiga": "2BL",
     "koti": "Grosswallstadt",
     "vieras": "N-Lubbecke",
-    "exp_diff": -0.37,
+    "exp_diff": -0.39,
     "exp_total": 57.59,
-    "arvio_ts": "2026-12-22 19:26:13"
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-23_2BL_Emsdetten_vs_Coburg_2000.json",
@@ -171,9 +171,9 @@
     "liiga": "2BL",
     "koti": "Emsdetten",
     "vieras": "Coburg 2000",
-    "exp_diff": 1.51,
+    "exp_diff": 1.49,
     "exp_total": 59.63,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-23_2BL_Dessauer_vs_Huttenberg.json",
@@ -182,9 +182,9 @@
     "liiga": "2BL",
     "koti": "Dessauer",
     "vieras": "Huttenberg",
-    "exp_diff": -0.2,
-    "exp_total": 62.89,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": -0.22,
+    "exp_total": 62.88,
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-22_Starligue_Tremblay_vs_Provence_Aix.json",
