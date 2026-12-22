@@ -523,9 +523,9 @@
     "liiga": "SVKExtraliga",
     "koti": "Modra",
     "vieras": "HK Kosice",
-    "exp_diff": -1.4,
-    "exp_total": 62.32,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "exp_diff": -0.56,
+    "exp_total": 62.65,
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-21_Handbollsligan_Ystads_IF_vs_Kristianstad.json",
@@ -558,7 +558,7 @@
     "vieras": "Wybrzeze Gdansk",
     "exp_diff": -5.16,
     "exp_total": 62.18,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-20_SWEWomenAllsv_Lugi_W_vs_Karra_W.json",
@@ -569,7 +569,7 @@
     "vieras": "Karra W",
     "exp_diff": 4.72,
     "exp_total": 54.98,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-20_SWEWomenAllsv_Karlskrona_W_vs_AIK_W.json",
@@ -580,7 +580,7 @@
     "vieras": "AIK W",
     "exp_diff": 0.84,
     "exp_total": 54.95,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-20_SWEAllsvenskan_Aranas_vs_Tumba.json",
@@ -589,9 +589,9 @@
     "liiga": "SWEAllsvenskan",
     "koti": "Aranas",
     "vieras": "Tumba",
-    "exp_diff": 1.07,
-    "exp_total": 64.49,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "exp_diff": 1.06,
+    "exp_total": 64.48,
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-20_KORHLeague_Incheon_City_vs_Sangmu.json",
@@ -602,7 +602,7 @@
     "vieras": "Sangmu",
     "exp_diff": 4.89,
     "exp_total": 52.85,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-20_Handbollsligan_Skovde_vs_Onnereds.json",
@@ -866,7 +866,7 @@
     "vieras": "Kroppskultur Dam W",
     "exp_diff": 0.24,
     "exp_total": 56.36,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-19_SWEWomenAllsv_Alingsas_W_vs_Tyreso_W.json",
@@ -1095,9 +1095,9 @@
     "liiga": "Proligue",
     "koti": "Valence",
     "vieras": "Val d'Oise",
-    "exp_diff": 1.99,
-    "exp_total": 64.39,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "exp_diff": 2.58,
+    "exp_total": 63.97,
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-19_Proligue_Cherbourg_vs_Creteil.json",
@@ -1106,9 +1106,9 @@
     "liiga": "Proligue",
     "koti": "Cherbourg",
     "vieras": "Creteil",
-    "exp_diff": 1.26,
-    "exp_total": 62.52,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "exp_diff": 0.87,
+    "exp_total": 62.26,
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-19_NORWomen1Div_Storhamar_2_W_vs_Asane_W.json",
@@ -1843,9 +1843,9 @@
     "liiga": "Starligue",
     "koti": "Toulouse",
     "vieras": "Nantes",
-    "exp_diff": -5.67,
-    "exp_total": 62.45,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "exp_diff": -6.09,
+    "exp_total": 62.36,
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-18_Starligue_PSG_vs_Cesson_Rennes-Metropole.json",
@@ -1854,9 +1854,9 @@
     "liiga": "Starligue",
     "koti": "PSG",
     "vieras": "Cesson Rennes-Metropole",
-    "exp_diff": 9.1,
-    "exp_total": 62.23,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "exp_diff": 9.12,
+    "exp_total": 62.29,
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-18_SWEAllsvenskan_IFK_Ystads_vs_Vasteras_Irsta_HF.json",
@@ -1953,9 +1953,9 @@
     "liiga": "Proligue",
     "koti": "Draguignan Var",
     "vieras": "Pontault",
-    "exp_diff": -5.96,
-    "exp_total": 60.56,
-    "arvio_ts": "2026-12-22 19:26:11"
+    "exp_diff": -6.11,
+    "exp_total": 60.59,
+    "arvio_ts": "2026-12-23 00:04:21"
   },
   {
     "file": "2026-12-18_Proligue_Dijon_vs_Valence.json",
