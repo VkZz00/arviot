@@ -391,9 +391,9 @@
     "liiga": "HBL",
     "koti": "Kiel",
     "vieras": "Goppingen",
-    "exp_diff": 5.07,
-    "exp_total": 57.08,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": 6.66,
+    "exp_total": 57.77,
+    "arvio_ts": "2026-12-23 00:04:22"
   },
   {
     "file": "2026-12-22_HBL_Hamburg_vs_Hannover-Burgdorf.json",
@@ -402,9 +402,9 @@
     "liiga": "HBL",
     "koti": "Hamburg",
     "vieras": "Hannover-Burgdorf",
-    "exp_diff": -0.06,
-    "exp_total": 60.98,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": 0.08,
+    "exp_total": 59.79,
+    "arvio_ts": "2026-12-23 00:04:22"
   },
   {
     "file": "2026-12-22_HBL_Gummersbach_vs_Fuchse_Berlin.json",
@@ -413,9 +413,9 @@
     "liiga": "HBL",
     "koti": "Gummersbach",
     "vieras": "Fuchse Berlin",
-    "exp_diff": -0.84,
-    "exp_total": 64.54,
-    "arvio_ts": "2026-12-22 19:26:12"
+    "exp_diff": -0.37,
+    "exp_total": 65.61,
+    "arvio_ts": "2026-12-23 00:04:22"
   },
   {
     "file": "2026-12-22_HBL_Erlangen_vs_SC_Magdeburg.json",
