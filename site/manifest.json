@@ -105,9 +105,9 @@
     "liiga": "Andebol1",
     "koti": "Povoa",
     "vieras": "Aguas Santas",
-    "exp_diff": 1.41,
-    "exp_total": 56.69,
-    "arvio_ts": "2026-12-22 19:26:13"
+    "exp_diff": 1.45,
+    "exp_total": 56.72,
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-23_Andebol1_Avanca_vs_Carvalhos.json",
@@ -116,9 +116,9 @@
     "liiga": "Andebol1",
     "koti": "Avanca",
     "vieras": "Carvalhos",
-    "exp_diff": 2.88,
-    "exp_total": 57.45,
-    "arvio_ts": "2026-12-22 19:26:13"
+    "exp_diff": 2.94,
+    "exp_total": 57.47,
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-23_2BL_Nordhorn-Lingen_vs_Leipzig.json",
@@ -138,9 +138,9 @@
     "liiga": "2BL",
     "koti": "Minden",
     "vieras": "Dormagen",
-    "exp_diff": 3.66,
+    "exp_diff": 3.64,
     "exp_total": 61.75,
-    "arvio_ts": "2026-12-22 19:26:13"
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-23_2BL_Lubeck-Schwartau_vs_Elbflorenz.json",
@@ -149,9 +149,9 @@
     "liiga": "2BL",
     "koti": "Lubeck-Schwartau",
     "vieras": "Elbflorenz",
-    "exp_diff": -1.42,
+    "exp_diff": -1.44,
     "exp_total": 62.32,
-    "arvio_ts": "2026-12-22 19:26:13"
+    "arvio_ts": "2026-12-23 00:04:23"
   },
   {
     "file": "2026-12-23_2BL_Grosswallstadt_vs_N-Lubbecke.json",
