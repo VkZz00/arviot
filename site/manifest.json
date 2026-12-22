@@ -55,6 +55,17 @@
     "arvio_ts": "2026-12-23 00:04:23"
   },
   {
+    "file": "2026-12-23_KORHLeague_SK_Hawks_vs_Doosan.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "KORHLeague",
+    "koti": "SK Hawks",
+    "vieras": "Doosan",
+    "exp_diff": 1.38,
+    "exp_total": 50.04,
+    "arvio_ts": "2026-12-23 00:07:00"
+  },
+  {
     "file": "2026-12-23_HBL_Stuttgart_vs_HBW_Balingen-Weilstetten.json",
     "sport": "handball",
     "pvm": "2026-12-23",
