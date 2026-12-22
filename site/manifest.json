@@ -121,6 +121,17 @@
     "arvio_ts": "2026-12-23 00:04:23"
   },
   {
+    "file": "2026-12-23_ASOBAL_Caserio_Ciudad_Real_vs_Puente_Genil.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "ASOBAL",
+    "koti": "Caserio Ciudad Real",
+    "vieras": "Puente Genil",
+    "exp_diff": 2.24,
+    "exp_total": 58.21,
+    "arvio_ts": "2026-12-23 00:05:39"
+  },
+  {
     "file": "2026-12-23_ASOBAL_CD_Bidasoa_Irun_vs_Atl_Valladolid.json",
     "sport": "handball",
     "pvm": "2026-12-23",
