@@ -66,6 +66,17 @@
     "arvio_ts": "2026-12-23 00:07:00"
   },
   {
+    "file": "2026-12-23_KORHLeague_Hanam_vs_Chungnam_Athletic.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "KORHLeague",
+    "koti": "Hanam",
+    "vieras": "Chungnam Athletic",
+    "exp_diff": 0.76,
+    "exp_total": 50.35,
+    "arvio_ts": "2026-12-23 00:07:11"
+  },
+  {
     "file": "2026-12-23_HBL_Stuttgart_vs_HBW_Balingen-Weilstetten.json",
     "sport": "handball",
     "pvm": "2026-12-23",
