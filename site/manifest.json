@@ -55,6 +55,17 @@
     "arvio_ts": "2026-12-23 20:58:35"
   },
   {
+    "file": "2026-12-23_Starligue_Caen_vs_Cesson_Rennes-Metropole.json",
+    "sport": "handball",
+    "pvm": "2026-12-23",
+    "liiga": "Starligue",
+    "koti": "Caen",
+    "vieras": "Cesson Rennes-Metropole",
+    "exp_diff": 0.32,
+    "exp_total": 62.47,
+    "arvio_ts": "2026-12-23 20:59:58"
+  },
+  {
     "file": "2026-12-23_KORHLeague_SK_Hawks_vs_Doosan.json",
     "sport": "handball",
     "pvm": "2026-12-23",
