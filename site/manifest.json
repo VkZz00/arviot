@@ -1,5 +1,16 @@
 [
   {
+    "file": "2026-12-26_Handbollsligan_Lugi_vs_Malmo.json",
+    "sport": "handball",
+    "pvm": "2026-12-26",
+    "liiga": "Handbollsligan",
+    "koti": "Lugi",
+    "vieras": "Malmo",
+    "exp_diff": -2.5,
+    "exp_total": 64.27,
+    "arvio_ts": "2026-12-25 14:48:54"
+  },
+  {
     "file": "2026-12-25_KORHLeague_Sangmu_vs_Chungnam_Athletic.json",
     "sport": "handball",
     "pvm": "2026-12-25",
