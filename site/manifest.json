@@ -11,6 +11,17 @@
     "arvio_ts": "2026-12-26 12:15:18"
   },
   {
+    "file": "2026-12-26_SWEAllsvenskan_Vasteras_Irsta_HF_vs_Lund.json",
+    "sport": "handball",
+    "pvm": "2026-12-26",
+    "liiga": "SWEAllsvenskan",
+    "koti": "Vasteras Irsta HF",
+    "vieras": "Lund",
+    "exp_diff": 2.0,
+    "exp_total": 60.47,
+    "arvio_ts": "2026-12-26 12:16:36"
+  },
+  {
     "file": "2026-12-26_SWEAllsvenskan_Guif_vs_Aranas.json",
     "sport": "handball",
     "pvm": "2026-12-26",
