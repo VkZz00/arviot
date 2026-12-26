@@ -1,5 +1,16 @@
 [
   {
+    "file": "2026-12-27_SWEWomenHBL_Ystads_W_vs_Helsingborg_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-27",
+    "liiga": "SWEWomenHBL",
+    "koti": "Ystads W",
+    "vieras": "Helsingborg W",
+    "exp_diff": -2.23,
+    "exp_total": 49.19,
+    "arvio_ts": "2026-12-26 17:22:57"
+  },
+  {
     "file": "2026-12-26_SWEWomenHBL_Savehof_W_vs_Onnereds_W.json",
     "sport": "handball",
     "pvm": "2026-12-26",
