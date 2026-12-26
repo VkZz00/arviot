@@ -1,5 +1,16 @@
 [
   {
+    "file": "2026-12-26_SWEWomenHBL_Savehof_W_vs_Onnereds_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-26",
+    "liiga": "SWEWomenHBL",
+    "koti": "Savehof W",
+    "vieras": "Onnereds W",
+    "exp_diff": 5.56,
+    "exp_total": 52.12,
+    "arvio_ts": "2026-12-26 12:15:18"
+  },
+  {
     "file": "2026-12-26_Handbollsligan_Lugi_vs_Malmo.json",
     "sport": "handball",
     "pvm": "2026-12-26",
