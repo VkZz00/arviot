@@ -44,6 +44,17 @@
     "arvio_ts": "2026-12-26 12:15:50"
   },
   {
+    "file": "2026-12-26_Handbollsligan_Amo_HK_vs_Karlskrona.json",
+    "sport": "handball",
+    "pvm": "2026-12-26",
+    "liiga": "Handbollsligan",
+    "koti": "Amo HK",
+    "vieras": "Karlskrona",
+    "exp_diff": 0.8,
+    "exp_total": 62.64,
+    "arvio_ts": "2026-12-26 12:15:59"
+  },
+  {
     "file": "2026-12-25_KORHLeague_Sangmu_vs_Chungnam_Athletic.json",
     "sport": "handball",
     "pvm": "2026-12-25",
