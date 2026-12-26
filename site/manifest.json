@@ -11,6 +11,17 @@
     "arvio_ts": "2026-12-26 17:22:57"
   },
   {
+    "file": "2026-12-27_GERWomenBL_Metzingen_W_vs_Oldenburg_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-27",
+    "liiga": "GERWomenBL",
+    "koti": "Metzingen W",
+    "vieras": "Oldenburg W",
+    "exp_diff": -1.02,
+    "exp_total": 62.12,
+    "arvio_ts": "2026-12-26 17:42:55"
+  },
+  {
     "file": "2026-12-26_SWEWomenHBL_Savehof_W_vs_Onnereds_W.json",
     "sport": "handball",
     "pvm": "2026-12-26",
