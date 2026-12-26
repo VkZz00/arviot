@@ -33,6 +33,17 @@
     "arvio_ts": "2026-12-25 14:48:54"
   },
   {
+    "file": "2026-12-26_Handbollsligan_Hammarby_vs_Skovde.json",
+    "sport": "handball",
+    "pvm": "2026-12-26",
+    "liiga": "Handbollsligan",
+    "koti": "Hammarby",
+    "vieras": "Skovde",
+    "exp_diff": 1.98,
+    "exp_total": 59.95,
+    "arvio_ts": "2026-12-26 12:16:07"
+  },
+  {
     "file": "2026-12-26_Handbollsligan_Hallby_vs_Skanela.json",
     "sport": "handball",
     "pvm": "2026-12-26",
