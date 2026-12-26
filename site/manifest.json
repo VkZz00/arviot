@@ -11,6 +11,17 @@
     "arvio_ts": "2026-12-26 12:15:18"
   },
   {
+    "file": "2026-12-26_Handbollsligan_Savehof_vs_Alingsas.json",
+    "sport": "handball",
+    "pvm": "2026-12-26",
+    "liiga": "Handbollsligan",
+    "koti": "Savehof",
+    "vieras": "Alingsas",
+    "exp_diff": 1.45,
+    "exp_total": 57.56,
+    "arvio_ts": "2026-12-26 12:15:41"
+  },
+  {
     "file": "2026-12-26_Handbollsligan_Lugi_vs_Malmo.json",
     "sport": "handball",
     "pvm": "2026-12-26",
