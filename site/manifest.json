@@ -734,7 +734,7 @@
     "vieras": "Wybrzeze Gdansk",
     "exp_diff": -5.16,
     "exp_total": 62.18,
-    "arvio_ts": "2026-12-23 20:58:34"
+    "arvio_ts": "2026-12-26 12:16:59"
   },
   {
     "file": "2026-12-20_SWEWomenAllsv_Lugi_W_vs_Karra_W.json",
@@ -756,7 +756,7 @@
     "vieras": "AIK W",
     "exp_diff": 0.84,
     "exp_total": 54.95,
-    "arvio_ts": "2026-12-23 20:58:34"
+    "arvio_ts": "2026-12-26 12:16:59"
   },
   {
     "file": "2026-12-20_SWEAllsvenskan_Aranas_vs_Tumba.json",
@@ -767,7 +767,7 @@
     "vieras": "Tumba",
     "exp_diff": 1.06,
     "exp_total": 64.48,
-    "arvio_ts": "2026-12-23 20:58:34"
+    "arvio_ts": "2026-12-26 12:16:59"
   },
   {
     "file": "2026-12-20_KORHLeague_Incheon_City_vs_Sangmu.json",
@@ -776,9 +776,9 @@
     "liiga": "KORHLeague",
     "koti": "Incheon City",
     "vieras": "Sangmu",
-    "exp_diff": 4.86,
-    "exp_total": 52.76,
-    "arvio_ts": "2026-12-23 20:58:34"
+    "exp_diff": 4.46,
+    "exp_total": 52.24,
+    "arvio_ts": "2026-12-26 12:16:59"
   },
   {
     "file": "2026-12-20_Handbollsligan_Skovde_vs_Onnereds.json",
@@ -1042,7 +1042,7 @@
     "vieras": "Kroppskultur Dam W",
     "exp_diff": 0.24,
     "exp_total": 56.36,
-    "arvio_ts": "2026-12-23 20:58:34"
+    "arvio_ts": "2026-12-26 12:16:59"
   },
   {
     "file": "2026-12-19_SWEWomenAllsv_Alingsas_W_vs_Tyreso_W.json",
@@ -2019,9 +2019,9 @@
     "liiga": "Starligue",
     "koti": "Toulouse",
     "vieras": "Nantes",
-    "exp_diff": -6.09,
-    "exp_total": 62.36,
-    "arvio_ts": "2026-12-23 20:58:34"
+    "exp_diff": -6.11,
+    "exp_total": 62.31,
+    "arvio_ts": "2026-12-26 12:16:59"
   },
   {
     "file": "2026-12-18_Starligue_PSG_vs_Cesson_Rennes-Metropole.json",
@@ -2130,8 +2130,8 @@
     "koti": "Draguignan Var",
     "vieras": "Pontault",
     "exp_diff": -6.11,
-    "exp_total": 60.59,
-    "arvio_ts": "2026-12-23 20:58:34"
+    "exp_total": 60.58,
+    "arvio_ts": "2026-12-26 12:16:59"
   },
   {
     "file": "2026-12-18_Proligue_Dijon_vs_Valence.json",
