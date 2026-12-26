@@ -105,9 +105,9 @@
     "liiga": "KORHLeague",
     "koti": "Incheon City",
     "vieras": "Doosan",
-    "exp_diff": 1.71,
-    "exp_total": 52.97,
-    "arvio_ts": "2026-12-23 20:58:35"
+    "exp_diff": 1.16,
+    "exp_total": 52.42,
+    "arvio_ts": "2026-12-26 12:16:59"
   },
   {
     "file": "2026-12-25_KORHLeague_Hanam_vs_SK_Hawks.json",
@@ -116,9 +116,9 @@
     "liiga": "KORHLeague",
     "koti": "Hanam",
     "vieras": "SK Hawks",
-    "exp_diff": -2.87,
-    "exp_total": 50.22,
-    "arvio_ts": "2026-12-23 20:58:35"
+    "exp_diff": -4.11,
+    "exp_total": 50.84,
+    "arvio_ts": "2026-12-26 12:16:59"
   },
   {
     "file": "2026-12-23_Starligue_PSG_vs_Nimes.json",
