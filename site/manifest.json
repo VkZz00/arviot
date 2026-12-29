@@ -1,5 +1,16 @@
 [
   {
+    "file": "2026-12-29_SWEWomenHBL_Kristianstad_W_vs_Hallby_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-29",
+    "liiga": "SWEWomenHBL",
+    "koti": "Kristianstad W",
+    "vieras": "Hallby W",
+    "exp_diff": -0.91,
+    "exp_total": 53.27,
+    "arvio_ts": "2026-12-29 18:22:21"
+  },
+  {
     "file": "2026-12-29_Handbollsligan_Skovde_vs_Lugi.json",
     "sport": "handball",
     "pvm": "2026-12-29",
