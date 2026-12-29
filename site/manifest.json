@@ -1,5 +1,16 @@
 [
   {
+    "file": "2026-12-29_Handbollsligan_Skovde_vs_Lugi.json",
+    "sport": "handball",
+    "pvm": "2026-12-29",
+    "liiga": "Handbollsligan",
+    "koti": "Skovde",
+    "vieras": "Lugi",
+    "exp_diff": 3.46,
+    "exp_total": 61.68,
+    "arvio_ts": "2026-12-29 08:58:38"
+  },
+  {
     "file": "2026-12-27_SWEWomenHBL_Ystads_W_vs_Helsingborg_W.json",
     "sport": "handball",
     "pvm": "2026-12-27",
