@@ -11,6 +11,17 @@
     "arvio_ts": "2026-12-29 08:58:38"
   },
   {
+    "file": "2026-12-29_Handbollsligan_Skanela_vs_Amo_HK.json",
+    "sport": "handball",
+    "pvm": "2026-12-29",
+    "liiga": "Handbollsligan",
+    "koti": "Skanela",
+    "vieras": "Amo HK",
+    "exp_diff": -1.62,
+    "exp_total": 61.59,
+    "arvio_ts": "2026-12-29 18:14:41"
+  },
+  {
     "file": "2026-12-29_Handbollsligan_Alingsas_vs_Hammarby.json",
     "sport": "handball",
     "pvm": "2026-12-29",
