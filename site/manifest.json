@@ -11,6 +11,17 @@
     "arvio_ts": "2026-12-29 08:58:38"
   },
   {
+    "file": "2026-12-29_Handbollsligan_Alingsas_vs_Hammarby.json",
+    "sport": "handball",
+    "pvm": "2026-12-29",
+    "liiga": "Handbollsligan",
+    "koti": "Alingsas",
+    "vieras": "Hammarby",
+    "exp_diff": 0.67,
+    "exp_total": 58.14,
+    "arvio_ts": "2026-12-29 08:59:06"
+  },
+  {
     "file": "2026-12-27_SWEWomenHBL_Ystads_W_vs_Helsingborg_W.json",
     "sport": "handball",
     "pvm": "2026-12-27",
