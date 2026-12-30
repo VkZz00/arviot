@@ -99,6 +99,17 @@
     "arvio_ts": "2026-12-30 10:53:33"
   },
   {
+    "file": "2026-12-30_GERWomenBL_Thuringer_W_vs_Bensheim-Auerbach_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "GERWomenBL",
+    "koti": "Thuringer W",
+    "vieras": "Bensheim-Auerbach W",
+    "exp_diff": 2.27,
+    "exp_total": 64.0,
+    "arvio_ts": "2026-12-30 10:54:16"
+  },
+  {
     "file": "2026-12-30_GERWomenBL_Leipzig_W_vs_Neckarsulmer_W.json",
     "sport": "handball",
     "pvm": "2026-12-30",
