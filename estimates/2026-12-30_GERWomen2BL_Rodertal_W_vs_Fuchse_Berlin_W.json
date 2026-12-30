@@ -1,0 +1,264 @@
+{
+  "sport": "handball",
+  "pvm": "2026-12-30",
+  "liiga": "GERWomen2BL",
+  "koti": "Rodertal W",
+  "vieras": "Fuchse Berlin W",
+  "arvio_ts": "2026-12-30 09:54:55",
+  "exp_koti": 29.44,
+  "exp_vieras": 28.39,
+  "exp_diff": 1.05,
+  "exp_total": 57.92,
+  "sigma_d": 5.14,
+  "sigma_t": 6.26,
+  "p_H": 0.5228,
+  "p_D": 0.1097,
+  "p_A": 0.3675,
+  "fair_H": 1.91,
+  "fair_D": 9.11,
+  "fair_A": 2.72,
+  "p_ml_H": 0.5872,
+  "p_ml_A": 0.4128,
+  "fair_ml_H": 1.7,
+  "fair_ml_A": 2.42,
+  "ah_line": -1.0,
+  "ah_grid": [
+    {
+      "ah": -4.0,
+      "p_H": 0.2508,
+      "p_A": 0.6834,
+      "p_push": 0.0658,
+      "fair_H": 3.72,
+      "fair_A": 1.37,
+      "main": false
+    },
+    {
+      "ah": -3.5,
+      "p_H": 0.3166,
+      "p_A": 0.6834,
+      "p_push": 0.0,
+      "fair_H": 3.16,
+      "fair_A": 1.46,
+      "main": false
+    },
+    {
+      "ah": -3.0,
+      "p_H": 0.3166,
+      "p_A": 0.6113,
+      "p_push": 0.0721,
+      "fair_H": 2.93,
+      "fair_A": 1.52,
+      "main": false
+    },
+    {
+      "ah": -2.5,
+      "p_H": 0.3887,
+      "p_A": 0.6113,
+      "p_push": 0.0,
+      "fair_H": 2.57,
+      "fair_A": 1.64,
+      "main": false
+    },
+    {
+      "ah": -2.0,
+      "p_H": 0.3887,
+      "p_A": 0.5351,
+      "p_push": 0.0762,
+      "fair_H": 2.38,
+      "fair_A": 1.73,
+      "main": false
+    },
+    {
+      "ah": -1.5,
+      "p_H": 0.4649,
+      "p_A": 0.5351,
+      "p_push": 0.0,
+      "fair_H": 2.15,
+      "fair_A": 1.87,
+      "main": false
+    },
+    {
+      "ah": -1.0,
+      "p_H": 0.4649,
+      "p_A": 0.4575,
+      "p_push": 0.0775,
+      "fair_H": 1.98,
+      "fair_A": 2.02,
+      "main": true
+    },
+    {
+      "ah": -0.5,
+      "p_H": 0.5425,
+      "p_A": 0.4575,
+      "p_push": 0.0,
+      "fair_H": 1.84,
+      "fair_A": 2.19,
+      "main": false
+    },
+    {
+      "ah": 0.0,
+      "p_H": 0.5425,
+      "p_A": 0.3816,
+      "p_push": 0.0759,
+      "fair_H": 1.7,
+      "fair_A": 2.42,
+      "main": false
+    },
+    {
+      "ah": 0.5,
+      "p_H": 0.6184,
+      "p_A": 0.3816,
+      "p_push": 0.0,
+      "fair_H": 1.62,
+      "fair_A": 2.62,
+      "main": false
+    },
+    {
+      "ah": 1.0,
+      "p_H": 0.6184,
+      "p_A": 0.31,
+      "p_push": 0.0716,
+      "fair_H": 1.5,
+      "fair_A": 2.99,
+      "main": false
+    },
+    {
+      "ah": 1.5,
+      "p_H": 0.69,
+      "p_A": 0.31,
+      "p_push": 0.0,
+      "fair_H": 1.45,
+      "fair_A": 3.23,
+      "main": false
+    },
+    {
+      "ah": 2.0,
+      "p_H": 0.69,
+      "p_A": 0.2449,
+      "p_push": 0.0651,
+      "fair_H": 1.35,
+      "fair_A": 3.82,
+      "main": false
+    }
+  ],
+  "ou_line": 58.0,
+  "ou_grid": [
+    {
+      "ou": 55.0,
+      "p_over": 0.6503,
+      "p_under": 0.2926,
+      "p_push": 0.0571,
+      "fair_over": 1.45,
+      "fair_under": 3.22,
+      "main": false
+    },
+    {
+      "ou": 55.5,
+      "p_over": 0.6503,
+      "p_under": 0.3497,
+      "p_push": 0.0,
+      "fair_over": 1.54,
+      "fair_under": 2.86,
+      "main": false
+    },
+    {
+      "ou": 56.0,
+      "p_over": 0.5896,
+      "p_under": 0.3497,
+      "p_push": 0.0607,
+      "fair_over": 1.59,
+      "fair_under": 2.69,
+      "main": false
+    },
+    {
+      "ou": 56.5,
+      "p_over": 0.5896,
+      "p_under": 0.4104,
+      "p_push": 0.0,
+      "fair_over": 1.7,
+      "fair_under": 2.44,
+      "main": false
+    },
+    {
+      "ou": 57.0,
+      "p_over": 0.5266,
+      "p_under": 0.4104,
+      "p_push": 0.063,
+      "fair_over": 1.78,
+      "fair_under": 2.28,
+      "main": false
+    },
+    {
+      "ou": 57.5,
+      "p_over": 0.5266,
+      "p_under": 0.4734,
+      "p_push": 0.0,
+      "fair_over": 1.9,
+      "fair_under": 2.11,
+      "main": false
+    },
+    {
+      "ou": 58.0,
+      "p_over": 0.463,
+      "p_under": 0.4734,
+      "p_push": 0.0636,
+      "fair_over": 2.02,
+      "fair_under": 1.98,
+      "main": true
+    },
+    {
+      "ou": 58.5,
+      "p_over": 0.463,
+      "p_under": 0.537,
+      "p_push": 0.0,
+      "fair_over": 2.16,
+      "fair_under": 1.86,
+      "main": false
+    },
+    {
+      "ou": 59.0,
+      "p_over": 0.4003,
+      "p_under": 0.537,
+      "p_push": 0.0627,
+      "fair_over": 2.34,
+      "fair_under": 1.75,
+      "main": false
+    },
+    {
+      "ou": 59.5,
+      "p_over": 0.4003,
+      "p_under": 0.5997,
+      "p_push": 0.0,
+      "fair_over": 2.5,
+      "fair_under": 1.67,
+      "main": false
+    },
+    {
+      "ou": 60.0,
+      "p_over": 0.3401,
+      "p_under": 0.5997,
+      "p_push": 0.0602,
+      "fair_over": 2.76,
+      "fair_under": 1.57,
+      "main": false
+    },
+    {
+      "ou": 60.5,
+      "p_over": 0.3401,
+      "p_under": 0.6599,
+      "p_push": 0.0,
+      "fair_over": 2.94,
+      "fair_under": 1.52,
+      "main": false
+    },
+    {
+      "ou": 61.0,
+      "p_over": 0.2837,
+      "p_under": 0.6599,
+      "p_push": 0.0564,
+      "fair_over": 3.33,
+      "fair_under": 1.43,
+      "main": false
+    }
+  ]
+}

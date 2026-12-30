@@ -77,6 +77,17 @@
     "arvio_ts": "2026-12-30 09:53:48"
   },
   {
+    "file": "2026-12-30_GERWomen2BL_Rodertal_W_vs_Fuchse_Berlin_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "GERWomen2BL",
+    "koti": "Rodertal W",
+    "vieras": "Fuchse Berlin W",
+    "exp_diff": 1.05,
+    "exp_total": 57.92,
+    "arvio_ts": "2026-12-30 09:54:55"
+  },
+  {
     "file": "2026-12-29_SWEWomenHBL_Kristianstad_W_vs_Hallby_W.json",
     "sport": "handball",
     "pvm": "2026-12-29",
