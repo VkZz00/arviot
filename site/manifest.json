@@ -33,6 +33,17 @@
     "arvio_ts": "2026-12-30 09:50:21"
   },
   {
+    "file": "2026-12-30_SWEWomenHBL_Boden_W_vs_Skuru_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "SWEWomenHBL",
+    "koti": "Boden W",
+    "vieras": "Skuru W",
+    "exp_diff": 2.06,
+    "exp_total": 54.66,
+    "arvio_ts": "2026-12-30 09:51:34"
+  },
+  {
     "file": "2026-12-29_SWEWomenHBL_Kristianstad_W_vs_Hallby_W.json",
     "sport": "handball",
     "pvm": "2026-12-29",
