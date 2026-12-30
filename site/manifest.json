@@ -99,6 +99,17 @@
     "arvio_ts": "2026-12-30 10:53:33"
   },
   {
+    "file": "2026-12-30_GERWomenBL_Leipzig_W_vs_Neckarsulmer_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "GERWomenBL",
+    "koti": "Leipzig W",
+    "vieras": "Neckarsulmer W",
+    "exp_diff": -3.37,
+    "exp_total": 57.44,
+    "arvio_ts": "2026-12-30 10:53:44"
+  },
+  {
     "file": "2026-12-30_GERWomen2BL_TuS_Lintfort_W_vs_Waiblingen_W.json",
     "sport": "handball",
     "pvm": "2026-12-30",
