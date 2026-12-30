@@ -110,6 +110,17 @@
     "arvio_ts": "2026-12-30 09:54:55"
   },
   {
+    "file": "2026-12-30_GERWomen2BL_Nurtingen_W_vs_Regensburg_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "GERWomen2BL",
+    "koti": "Nurtingen W",
+    "vieras": "Regensburg W",
+    "exp_diff": 4.88,
+    "exp_total": 61.41,
+    "arvio_ts": "2026-12-30 09:56:46"
+  },
+  {
     "file": "2026-12-30_GERWomen2BL_Mainz_W_vs_Bergischer_W.json",
     "sport": "handball",
     "pvm": "2026-12-30",
