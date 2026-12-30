@@ -1,5 +1,16 @@
 [
   {
+    "file": "2026-12-30_SWEWomenHBL_Skovde_W_vs_Skara_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "SWEWomenHBL",
+    "koti": "Skovde W",
+    "vieras": "Skara W",
+    "exp_diff": -4.4,
+    "exp_total": 54.09,
+    "arvio_ts": "2026-12-30 09:50:32"
+  },
+  {
     "file": "2026-12-30_SWEWomenHBL_Helsingborg_W_vs_Savehof_W.json",
     "sport": "handball",
     "pvm": "2026-12-30",
