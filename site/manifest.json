@@ -99,6 +99,17 @@
     "arvio_ts": "2026-12-30 09:55:11"
   },
   {
+    "file": "2026-12-30_GERWomen2BL_SV_Todesfelde_W_vs_HSG_Freiburg_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "GERWomen2BL",
+    "koti": "SV Todesfelde W",
+    "vieras": "HSG Freiburg W",
+    "exp_diff": -3.69,
+    "exp_total": 60.72,
+    "arvio_ts": "2026-12-30 09:57:00"
+  },
+  {
     "file": "2026-12-30_GERWomen2BL_Rodertal_W_vs_Fuchse_Berlin_W.json",
     "sport": "handball",
     "pvm": "2026-12-30",
