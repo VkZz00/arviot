@@ -55,6 +55,17 @@
     "arvio_ts": "2026-12-30 09:53:39"
   },
   {
+    "file": "2026-12-30_Handbollsligan_Kristianstad_vs_Hallby.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "Handbollsligan",
+    "koti": "Kristianstad",
+    "vieras": "Hallby",
+    "exp_diff": 5.54,
+    "exp_total": 60.0,
+    "arvio_ts": "2026-12-30 09:53:58"
+  },
+  {
     "file": "2026-12-30_Handbollsligan_Karlskrona_vs_Helsingborg.json",
     "sport": "handball",
     "pvm": "2026-12-30",
