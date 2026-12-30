@@ -121,6 +121,17 @@
     "arvio_ts": "2026-12-30 10:53:44"
   },
   {
+    "file": "2026-12-30_GERWomenBL_Halle-Neustadt_W_vs_Goppingen_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "GERWomenBL",
+    "koti": "Halle-Neustadt W",
+    "vieras": "Goppingen W",
+    "exp_diff": 0.31,
+    "exp_total": 60.85,
+    "arvio_ts": "2026-12-30 10:54:37"
+  },
+  {
     "file": "2026-12-30_GERWomen2BL_TuS_Lintfort_W_vs_Waiblingen_W.json",
     "sport": "handball",
     "pvm": "2026-12-30",
