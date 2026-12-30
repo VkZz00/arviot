@@ -77,6 +77,17 @@
     "arvio_ts": "2026-12-30 09:53:48"
   },
   {
+    "file": "2026-12-30_GERWomen2BL_Solingen_W_vs_Leverkusen_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "GERWomen2BL",
+    "koti": "Solingen W",
+    "vieras": "Leverkusen W",
+    "exp_diff": 7.73,
+    "exp_total": 60.23,
+    "arvio_ts": "2026-12-30 09:55:11"
+  },
+  {
     "file": "2026-12-30_GERWomen2BL_Rodertal_W_vs_Fuchse_Berlin_W.json",
     "sport": "handball",
     "pvm": "2026-12-30",
