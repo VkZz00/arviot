@@ -44,6 +44,17 @@
     "arvio_ts": "2026-12-30 09:51:34"
   },
   {
+    "file": "2026-12-30_NORWomenElit_Larvik_W_vs_Follo_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "NORWomenElit",
+    "koti": "Larvik W",
+    "vieras": "Follo W",
+    "exp_diff": 7.9,
+    "exp_total": 61.72,
+    "arvio_ts": "2026-12-30 10:52:57"
+  },
+  {
     "file": "2026-12-30_Handbollsligan_Malmo_vs_Savehof.json",
     "sport": "handball",
     "pvm": "2026-12-30",
