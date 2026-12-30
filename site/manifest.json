@@ -44,6 +44,17 @@
     "arvio_ts": "2026-12-30 09:51:34"
   },
   {
+    "file": "2026-12-30_Handbollsligan_Malmo_vs_Savehof.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "Handbollsligan",
+    "koti": "Malmo",
+    "vieras": "Savehof",
+    "exp_diff": 0.22,
+    "exp_total": 62.12,
+    "arvio_ts": "2026-12-30 09:53:39"
+  },
+  {
     "file": "2026-12-29_SWEWomenHBL_Kristianstad_W_vs_Hallby_W.json",
     "sport": "handball",
     "pvm": "2026-12-29",
