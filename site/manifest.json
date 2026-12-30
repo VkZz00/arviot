@@ -77,6 +77,17 @@
     "arvio_ts": "2026-12-30 09:53:48"
   },
   {
+    "file": "2026-12-30_GERWomen2BL_TuS_Lintfort_W_vs_Waiblingen_W.json",
+    "sport": "handball",
+    "pvm": "2026-12-30",
+    "liiga": "GERWomen2BL",
+    "koti": "TuS Lintfort W",
+    "vieras": "Waiblingen W",
+    "exp_diff": -3.77,
+    "exp_total": 56.79,
+    "arvio_ts": "2026-12-30 09:55:22"
+  },
+  {
     "file": "2026-12-30_GERWomen2BL_Solingen_W_vs_Leverkusen_W.json",
     "sport": "handball",
     "pvm": "2026-12-30",
