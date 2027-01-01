@@ -11,6 +11,17 @@
     "arvio_ts": "2027-01-01 12:50:17"
   },
   {
+    "file": "2027-01-01_FRAWomenD1_Nice_W_vs_Toulon_W.json",
+    "sport": "handball",
+    "pvm": "2027-01-01",
+    "liiga": "FRAWomenD1",
+    "koti": "Nice W",
+    "vieras": "Toulon W",
+    "exp_diff": 0.41,
+    "exp_total": 57.08,
+    "arvio_ts": "2027-01-01 12:50:50"
+  },
+  {
     "file": "2027-01-01_FRAWomenD1_Dijon_W_vs_Plan_de_Cuques_W.json",
     "sport": "handball",
     "pvm": "2027-01-01",
