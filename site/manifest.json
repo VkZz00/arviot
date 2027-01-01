@@ -1,5 +1,16 @@
 [
   {
+    "file": "2027-01-01_FRAWomenD1_Paris_92_W_vs_Saint_Amand_W.json",
+    "sport": "handball",
+    "pvm": "2027-01-01",
+    "liiga": "FRAWomenD1",
+    "koti": "Paris 92 W",
+    "vieras": "Saint Amand W",
+    "exp_diff": -1.75,
+    "exp_total": 54.08,
+    "arvio_ts": "2027-01-01 12:50:17"
+  },
+  {
     "file": "2026-12-30_SWEWomenHBL_Skovde_W_vs_Skara_W.json",
     "sport": "handball",
     "pvm": "2026-12-30",
