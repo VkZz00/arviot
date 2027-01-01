@@ -22,6 +22,17 @@
     "arvio_ts": "2027-01-01 12:50:28"
   },
   {
+    "file": "2027-01-01_FRAWomenD1_Chambray_Touraine_W_vs_Stella_St_Maur_W.json",
+    "sport": "handball",
+    "pvm": "2027-01-01",
+    "liiga": "FRAWomenD1",
+    "koti": "Chambray Touraine W",
+    "vieras": "Stella St. Maur W",
+    "exp_diff": 10.56,
+    "exp_total": 55.17,
+    "arvio_ts": "2027-01-01 12:50:40"
+  },
+  {
     "file": "2026-12-30_SWEWomenHBL_Skovde_W_vs_Skara_W.json",
     "sport": "handball",
     "pvm": "2026-12-30",
